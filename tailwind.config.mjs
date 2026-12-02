@@ -39,8 +39,22 @@ export default {
 				apple: 'rgba(0, 0, 0, 0.22) 3px 5px 30px 0px'
 			},
 			fontFamily: {
-				'sf-display': ['"SF Pro Display"', '"SF Pro Icons"', '"Helvetica Neue"', 'Helvetica', 'Arial', 'sans-serif'],
-				'sf-text': ['"SF Pro Text"', '"SF Pro Icons"', '"Helvetica Neue"', 'Helvetica', 'Arial', 'sans-serif']
+				'sf-display': [
+					'"SF Pro Display"',
+					'"SF Pro Icons"',
+					'"Helvetica Neue"',
+					'Helvetica',
+					'Arial',
+					'sans-serif'
+				],
+				'sf-text': [
+					'"SF Pro Text"',
+					'"SF Pro Icons"',
+					'"Helvetica Neue"',
+					'Helvetica',
+					'Arial',
+					'sans-serif'
+				]
 			},
 			typography: {
 				DEFAULT: {

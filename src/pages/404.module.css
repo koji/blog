@@ -1,43 +1,43 @@
 .container {
-  width: 100%;
-  margin-left: auto;
-  margin-right: auto;
-  text-align: center;
+	width: 100%;
+	margin-left: auto;
+	margin-right: auto;
+	text-align: center;
 }
 
 .image {
-  display: block; /* mx-autoを効かせるために必要 */
-  margin-top: 2rem;    /* my-8 (32px) */
-  margin-bottom: 2rem; /* my-8 (32px) */
-  margin-left: auto;   /* mx-auto */
-  margin-right: auto;  /* mx-auto */
+	display: block; /* mx-autoを効かせるために必要 */
+	margin-top: 2rem; /* my-8 (32px) */
+	margin-bottom: 2rem; /* my-8 (32px) */
+	margin-left: auto; /* mx-auto */
+	margin-right: auto; /* mx-auto */
 }
 
 .content {
-  padding: 1rem; /* p-4 (16px) */
+	padding: 1rem; /* p-4 (16px) */
 }
 
 .title {
-  font-size: 40px;
-  font-weight: 600;
-  margin-top: 1rem;    /* my-4 (16px) */
-  margin-bottom: 1rem; /* my-4 (16px) */
-  color: #1d1d1f;      /* text-apple-near-black（カスタムカラー想定） */
-  line-height: 1.07;
-  letter-spacing: -0.28px;
+	font-size: 40px;
+	font-weight: 600;
+	margin-top: 1rem; /* my-4 (16px) */
+	margin-bottom: 1rem; /* my-4 (16px) */
+	color: #1d1d1f; /* text-apple-near-black（カスタムカラー想定） */
+	line-height: 1.07;
+	letter-spacing: -0.28px;
 }
 
 .description {
-  font-size: 17px;
-  color: rgba(0, 0, 0, 0.8); /* text-black/80 */
-  line-height: 1.47;
-  letter-spacing: -0.374px;
+	font-size: 17px;
+	color: rgba(0, 0, 0, 0.8); /* text-black/80 */
+	line-height: 1.47;
+	letter-spacing: -0.374px;
 }
 
 :global(.dark) .title {
-  color: #ffffff;
+	color: #ffffff;
 }
 
 :global(.dark) .description {
-  color: rgba(255, 255, 255, 0.8);
+	color: rgba(255, 255, 255, 0.8);
 }

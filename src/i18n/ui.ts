@@ -20,7 +20,8 @@ export const ui = {
 
 		// Page: tags index - src/pages/tags/index.astro
 		'page.tags.title': 'All Tags',
-		'page.tags.description': 'Post tags: concise keywords categorizing content for easy navigation and improved searchability',
+		'page.tags.description':
+			'Post tags: concise keywords categorizing content for easy navigation and improved searchability',
 
 		// Page: tag [tag] - src/pages/tags/[tag]/index.astro
 		// Used as prefix: `All Posts Tagged with ${tag}`
@@ -31,7 +32,8 @@ export const ui = {
 
 		// Page: projects - src/pages/projects/index.astro
 		'page.projects.title': 'All My Projects',
-		'page.projects.description': 'All my project portfolio from real projects to open source projects.',
+		'page.projects.description':
+			'All my project portfolio from real projects to open source projects.',
 
 		// Page: about - src/pages/about.astro
 		'page.about.title': 'About Me',
@@ -89,7 +91,8 @@ export const ui = {
 
 		// Page: tags index
 		'page.tags.title': 'すべてのタグ',
-		'page.tags.description': '投稿タグ：コンテンツを分類し、ナビゲーションと検索性を向上させる簡潔なキーワード',
+		'page.tags.description':
+			'投稿タグ：コンテンツを分類し、ナビゲーションと検索性を向上させる簡潔なキーワード',
 
 		// Page: tag [tag]
 		'page.tag.titlePrefix': 'タグ',
@@ -98,7 +101,8 @@ export const ui = {
 
 		// Page: projects
 		'page.projects.title': 'すべてのプロジェクト',
-		'page.projects.description': '実務プロジェクトからオープンソースまで、私のプロジェクトポートフォリオ一覧です。',
+		'page.projects.description':
+			'実務プロジェクトからオープンソースまで、私のプロジェクトポートフォリオ一覧です。',
 
 		// Page: about
 		'page.about.title': '私について',
@@ -119,7 +123,8 @@ export const ui = {
 		'page.about.heading.next': '今後について',
 		'page.about.paragraph.next':
 			'現在、創造性とテクノロジーを融合させ続けられるソフトウェアエンジニアリングの次の挑戦を探しています。技術的な熟練、創造的な問題解決、そして意味のあるインパクトを生み出す意欲を兼ね備えた人材をお探しでしたら、ぜひご連絡ください！',
-		'page.about.paragraph.contact': '{linkedin} からお気軽にご連絡ください — 新たな機会やコラボレーションを常に歓迎しています！',
+		'page.about.paragraph.contact':
+			'{linkedin} からお気軽にご連絡ください — 新たな機会やコラボレーションを常に歓迎しています！',
 
 		// Post
 		'post.publishedOn': '公開日',

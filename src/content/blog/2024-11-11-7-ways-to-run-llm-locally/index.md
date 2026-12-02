@@ -5,7 +5,8 @@ slug: '6-easy-ways-to-run-llm-locally'
 description: 'Discover six user-friendly tools to run large language models (LLMs) locally on your computer. From LM Studio to NextChat, learn how to leverage powerful AI capabilities offline, ensuring privacy and control over your data. Perfect for developers, AI enthusiasts, and privacy-conscious users.'
 pubDate: '2024-11-11'
 updatedDate: '2024-11-11'
-tags: ['LLM', 'LocalLLM', 'Ollama', 'LM Studio', 'GPT4ALL', 'NextChat', 'llama.cpp']
+tags:
+  ['LLM', 'LocalLLM', 'Ollama', 'LM Studio', 'GPT4ALL', 'NextChat', 'llama.cpp']
 coverImage: 'cover.jpg'
 ---
 
