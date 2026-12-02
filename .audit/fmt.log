@@ -1,0 +1,5 @@
+format targets: src/pages/tags/index.module.css, scripts/verify-tags-css-module.mjs
+Checking formatting...
+
+All matched files use the correct format.
+Finished in 3ms on 2 files using 16 threads.

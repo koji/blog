@@ -1,57 +1,87 @@
 ---
-import { Image } from 'astro:assets';
-import BaseLayout from '../layouts/BaseLayout.astro';
-import kojiImg from '@src/assets/img/koji.jpg';
-import Prose from '../components/Prose.astro';
-import { useTranslations } from '@src/i18n/utils';
+import { Image } from "astro:assets";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import kojiImg from "@src/assets/img/koji.jpg";
+import Prose from "../components/Prose.astro";
+import { useTranslations } from "@src/i18n/utils";
 
-const lang = 'en' as const;
+const lang = "en" as const;
 const t = useTranslations(lang);
 ---
 
-<BaseLayout title={t('page.about.title')} description={t('page.about.description')} lang={lang}>
-	<div class='container'>
-		<main>
-			<article>
-				<div class='w-full md:flex md:items-center gap-16 mb-10'>
-					<div class='text-pretty leading-[1.47]'>
-						<h1 class='text-[40px] font-semibold mb-4 text-apple-near-black dark:text-white leading-[1.07] tracking-[-0.28px]'>{t('page.about.greeting')}</h1>
-						<Prose>
-							<div class='text-[17px]'>
-								<p>
-									I am a software engineer from Japan. I love sharing what i know. I'm also active on <a href='https://dev.to/0xkoji' target='_blank' rel='noopener noreferrer'>dev.to</a>, <a href='https://x.com/0xkoji' target='_blank' rel='noopener noreferrer'>x(ex-twitter)</a>, and <a href='https://bsky.app/profile/baxin.bsky.social' target='_blank' rel='noopener noreferrer'>Bluesky</a>.
-								</p>
-							</div>
-						</Prose>
-					</div>
-					<Image src={kojiImg} alt='koji' width={300} class='rounded-apple-lg rotate-3 mx-4 md:mx-0 shadow-apple' />
-				</div>
-				<Prose>
-					<div>
-						<h4>
-							{t('page.about.heading.role')}
-						</h4>
-						<p>
-							{t('page.about.paragraph.roleIntro')}
-						</p>
-						<p>
-							{t('page.about.paragraph.journey1')}
-						</p>
+<BaseLayout
+  title={t("page.about.title")}
+  description={t("page.about.description")}
+  lang={lang}
+>
+  <div class="container">
+    <main>
+      <article>
+        <div class="w-full md:flex md:items-center gap-16 mb-10">
+          <div class="text-pretty leading-[1.47]">
+            <h1
+              class="text-[40px] font-semibold mb-4 text-apple-near-black dark:text-white leading-[1.07] tracking-[-0.28px]"
+            >
+              {t("page.about.greeting")}
+            </h1>
+            <Prose>
+              <div class="text-[17px]">
+                <p>
+                  I am a software engineer from Japan. I love sharing what i
+                  know. I'm also active on <a
+                    href="https://dev.to/0xkoji"
+                    target="_blank"
+                    rel="noopener noreferrer">dev.to</a
+                  >, <a
+                    href="https://x.com/0xkoji"
+                    target="_blank"
+                    rel="noopener noreferrer">x</a
+                  >, and <a
+                    href="https://bsky.app/profile/baxin.bsky.social"
+                    target="_blank"
+                    rel="noopener noreferrer">Bluesky</a
+                  >.
+                </p>
+              </div>
+            </Prose>
+          </div>
+          <Image
+            src={kojiImg}
+            alt="koji"
+            width={300}
+            class="rounded-apple-lg rotate-3 mx-4 md:mx-0 shadow-apple"
+          />
+        </div>
+        <Prose>
+          <div>
+            <h4>
+              {t("page.about.heading.role")}
+            </h4>
+            <p>
+              {t("page.about.paragraph.roleIntro")}
+            </p>
+            <p>
+              {t("page.about.paragraph.journey1")}
+            </p>
 
-						<p>
-							{t('page.about.paragraph.journey2')}
-						</p>
-					</div>
+            <p>
+              {t("page.about.paragraph.journey2")}
+            </p>
+          </div>
 
-					<h4>{t('page.about.heading.next')}</h4>
-					<p>
-						{t('page.about.paragraph.next')}
-					</p>
-					<p>
-						Feel free to reach out to me here on <a href='https://www.linkedin.com/in/kojikanao' target='_blank' rel='noopener noreferrer'>LinkedIn</a>—I'm always open to new opportunities and collaborations!
-					</p>
-				</Prose>
-			</article>
-		</main>
-	</div>
+          <h4>{t("page.about.heading.next")}</h4>
+          <p>
+            {t("page.about.paragraph.next")}
+          </p>
+          <p>
+            Feel free to reach out to me here on <a
+              href="https://www.linkedin.com/in/kojikanao"
+              target="_blank"
+              rel="noopener noreferrer">LinkedIn</a
+            >—I'm always open to new opportunities and collaborations!
+          </p>
+        </Prose>
+      </article>
+    </main>
+  </div>
 </BaseLayout>

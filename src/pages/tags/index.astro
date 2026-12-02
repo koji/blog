@@ -4,6 +4,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '@src/layouts/BaseLayout.astro';
 import { slugify } from '@src/utils';
 import { filterByLang, getLocalizedPath, useTranslations } from '@src/i18n/utils';
+import styles from './index.module.css';
 
 const lang = 'en' as const;
 const t = useTranslations(lang);
@@ -57,20 +58,20 @@ const description = t('page.tags.description');
 ---
 
 <BaseLayout title={title} description={description} lang={lang}>
-	<div class='container'>
-    <div class="mb-10">
-      <h1 class="text-[40px] font-semibold mb-2 text-apple-near-black dark:text-white leading-[1.10] tracking-[-0.28px]">{title}</h1>
-      <p class="text-black/80 dark:text-white/80 text-[17px] leading-[1.47] tracking-[-0.374px]">{description}</p>
+	<div class={styles.container}>
+    <div class={styles.intro}>
+      <h1 class={styles.title}>{title}</h1>
+      <p class={styles.description}>{description}</p>
     </div>
     <div>
       {groupedTags.map(({ letter, tags }) => (
-        <div class="flex gap-3 border-b border-black/10 dark:border-white/10 py-4 mb-5 capitalize">
-          <h2 class="text-[28px] font-semibold text-apple-near-black dark:text-white w-8 shrink-0 tracking-[0.196px] leading-[1.14]">{letter}</h2>
-          <div class='flex gap-2 flex-wrap items-center'>
+        <div class={styles.group}>
+          <h2 class={styles.letter}>{letter}</h2>
+          <div class={styles.tagList}>
             {
               (tags || [] )?.map((tag: Tag) => (
                 <a
-                  class='tag-apple'
+                  class={styles.tag}
                   href={getLocalizedPath(`/tags/${tag.value}/`, lang)}>
                   {tag.label} ({tag.postCount})
                 </a>

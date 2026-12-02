@@ -1,0 +1,347 @@
+$ astro check && astro build
+[astro] `markdown.remarkPlugins`, `markdown.rehypePlugins`, and `markdown.remarkRehype` are deprecated. Pass them to `unified({...})` from `@astrojs/markdown-remark` directly instead.
+[2m18:17:04[22m [34m[vite][39m Re-optimizing dependencies because vite config has changed
+[2m18:17:05[22m [34m[content][39m Syncing content
+[2m18:17:05[22m [34m[content][39m Synced content
+[2m18:17:05[22m [34m[types][39m Generated [2m807ms[22m
+[2m18:17:05[22m [34m[check][39m Getting diagnostics for Astro files in C:\Users\19172\Desktop\dev\blog...
+[96msrc/pages/[...slug].astro[0m:[93m30[0m:[93m6[0m - [93mwarning[0m[90m ts(6196): [0m'Props' is declared but never used.
+
+[7m30[0m type Props = CollectionEntry<"blog">;
+[7m  [0m [93m     ~~~~~[0m
+
+Result (42 files): 
+- 0 errors
+- 0 warnings
+- 1 hint
+
+[astro] `markdown.remarkPlugins`, `markdown.rehypePlugins`, and `markdown.remarkRehype` are deprecated. Pass them to `unified({...})` from `@astrojs/markdown-remark` directly instead.
+[2m18:17:14[22m [34m[vite][39m Re-optimizing dependencies because vite config has changed
+[2m18:17:16[22m [34m[content][39m Syncing content
+[2m18:17:16[22m [34m[content][39m Synced content
+[2m18:17:16[22m [34m[types][39m Generated [2m1.23s[22m
+[2m18:17:16[22m [34m[build][39m output: [34m"static"[39m
+[2m18:17:16[22m [34m[build][39m mode: [34m"static"[39m
+[2m18:17:16[22m [34m[build][39m directory: [34mC:\Users\19172\Desktop\dev\blog\dist\[39m
+[2m18:17:16[22m [34m[build][39m Collecting build info...
+[2m18:17:16[22m [34m[build][39m [32mΓ£ô Completed in 1.34s.[39m
+[2m18:17:16[22m [34m[build][39m Building static entrypoints...
+[2m18:17:17[22m [34m[vite][39m [32mΓ£ô built in 1.07s[39m
+[2m18:17:17[22m [34m[vite][39m [32mΓ£ô built in 52ms[39m
+[2m18:17:17[22m [34m[build][39m Rearranging server assets...
+
+[42m[30m generating static routes [39m[49m
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/404.html[22m [2m(+29ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/about/index.html[22m [2m(+16ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/about/index.html[22m [2m(+11ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/projects/index.html[22m [2m(+12ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/rss.xml[22m [2m(+143ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/llm/index.html[22m [2m(+18ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/localllm/index.html[22m [2m(+8ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/ollama/index.html[22m [2m(+11ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/lm-studio/index.html[22m [2m(+9ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/gpt4all/index.html[22m [2m(+9ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/nextchat/index.html[22m [2m(+9ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/llama-cpp/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/openclaw/index.html[22m [2m(+8ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/agent/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/security/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/self-hosting/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/agents/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/phidata/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/local-llm/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/python/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/rag/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/ai/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/ocr/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/pytesseract/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/gradio/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/hugging-face/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/docker/index.html[22m [2m(+5ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/terax/index.html[22m [2m(+5ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/terminal/index.html[22m [2m(+20ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/cli/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/shai-hulud/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/npm/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/javascript/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/cybersecurity/index.html[22m [2m(+35ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/productivity/index.html[22m [2m(+9ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/tool/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/ubuntu/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/linux/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/curl/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/ip-lookup/index.html[22m [2m(+4ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/qr-code/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/weather-report/index.html[22m [2m(+5ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/cryptocurrency/index.html[22m [2m(+5ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/tech-tips/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/command-line/index.html[22m [2m(+5ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/windows/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/wsl/index.html[22m [2m(+8ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/flux1/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/text-to-image/index.html[22m [2m(+9ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/genai/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/nodejs/index.html[22m [2m(+5ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/pnpm/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/supply-chain/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/devops/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/raspberry-pi/index.html[22m [2m(+4ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/google-colab/index.html[22m [2m(+8ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/samurai/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/motion-tracking/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/machine-learning/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/zellij/index.html[22m [2m(+5ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/tts/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/voice-synthesis/index.html[22m [2m(+4ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/kokoro/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/huggingface/index.html[22m [2m(+5ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/asdf/index.html[22m [2m(+4ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/mise/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/toolchain/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/version-manager/index.html[22m [2m(+4ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/git/index.html[22m [2m(+5ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/installation-guide/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/gpu-acceleration/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/githubactions/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/discord/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/clawdbot/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/node-js/index.html[22m [2m(+5ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/tui/index.html[22m [2m(+5ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/mac/index.html[22m [2m(+5ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/diffusers/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/kali-linux/index.html[22m [2m(+5ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/mesop/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/supply-chain-security/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/monorepo/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/github-actions/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/wsl2/index.html[22m [2m(+5ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/cursor/index.html[22m [2m(+5ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/development/index.html[22m [2m(+8ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/tutorial/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/vscode/index.html[22m [2m(+5ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/extension/index.html[22m [2m(+5ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/shell/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/mcp/index.html[22m [2m(+7ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/snyk/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/google-code-assist/index.html[22m [2m(+6ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/tags/index.html[22m [2m(+26ms)[22m 
+[2m18:17:18[22m   [34mΓö£ΓöÇ[39m [2m/ja/index.html[22m [2m(+40ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/6-easy-ways-to-run-llm-locally/index.html[22m [2m(+45ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/a-quick-look-at-the-claw-family/index.html[22m [2m(+29ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/build-ai-agents-phidata-ollama/index.html[22m [2m(+37ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/build-text-extractor-python-under-30-lines/index.html[22m [2m(+22ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/building-terax-from-source-on-an-intel-mac/index.html[22m [2m(+13ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/check-shai-hulud-compromise/index.html[22m [2m(+9ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/cli-tools-for-boosting-developer-productivity/index.html[22m [2m(+8ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/completely-uninstall-ollama-ubuntu/index.html[22m [2m(+11ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/curl-ip-lookup-qr-code-weather-crypto/index.html[22m [2m(+9ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/docker-setup-wsl2-ubuntu-24-04/index.html[22m [2m(+9ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/flux-1-age-accuracy-longer-prompts/index.html[22m [2m(+12ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/fortifying-nodejs-supply-chain-pnpm-security/index.html[22m [2m(+10ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/how-to-install-docker-raspberry-pi/index.html[22m [2m(+13ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/how-to-run-samurai-on-google-colab/index.html[22m [2m(+32ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/install-zellij-on-wsl/index.html[22m [2m(+57ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/kokoro-tts-google-colab-tutorial/index.html[22m [2m(+38ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/login-huggingface-google-colab/index.html[22m [2m(+33ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/migration-from-asdf-to-mise/index.html[22m [2m(+19ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/oidc-authentication-succeeded-but-npm-publish-returned-404-here-s-what-happened/index.html[22m [2m(+25ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/ollama-llm-install-wsl/index.html[22m [2m(+13ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/prevent-huggingface-spaces-sleep-github-actions/index.html[22m [2m(+15ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/run-bitnet-wsl2-inference/index.html[22m [2m(+18ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/run-clawdbot-locally-discord/index.html[22m [2m(+14ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/run-flux1-on-mac-with-diffusers/index.html[22m [2m(+17ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/run-kali-linux-gui-apps-on-wsl2/index.html[22m [2m(+15ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/run-ollama-on-google-colab/index.html[22m [2m(+35ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/simple-chatbot-mesop-ollama-tutorial/index.html[22m [2m(+10ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/strengthening-dependency-security-in-a-monorepo/index.html[22m [2m(+9ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/update-docker-on-wsl2/index.html[22m [2m(+13ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/use-local-llm-with-cursor/index.html[22m [2m(+12ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/vscode-export-import-extensions/index.html[22m [2m(+23ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/vulnerability-scan-with-snyk-mcp-server-and-google-code-assist/index.html[22m [2m(+11ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/ja/wsl2-access-issue-error-0x80072745/index.html[22m [2m(+10ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/projects/projects[22m[33m[1m18:17:19[22m [WARN] [router][39m No API Route handler exists for the method "GET" for the route "/projects/projects".
+Found handlers: "projects"
+
+ [2m(+16ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/projects/index.html[22m [2m(+14ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/rss.xml[22m [2m(+18ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/llm/index.html[22m [2m(+9ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/localllm/index.html[22m [2m(+7ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/ollama/index.html[22m [2m(+9ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/lm-studio/index.html[22m [2m(+6ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/gpt4all/index.html[22m [2m(+7ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/nextchat/index.html[22m [2m(+6ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/llama-cpp/index.html[22m [2m(+6ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/openclaw/index.html[22m [2m(+9ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/agent/index.html[22m [2m(+8ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/security/index.html[22m [2m(+7ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/self-hosting/index.html[22m [2m(+6ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/agents/index.html[22m [2m(+12ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/phidata/index.html[22m [2m(+14ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/local-llm/index.html[22m [2m(+8ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/python/index.html[22m [2m(+9ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/rag/index.html[22m [2m(+7ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/ai/index.html[22m [2m(+11ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/ocr/index.html[22m [2m(+7ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/pytesseract/index.html[22m [2m(+7ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/gradio/index.html[22m [2m(+6ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/hugging-face/index.html[22m [2m(+8ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/docker/index.html[22m [2m(+7ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/terax/index.html[22m [2m(+11ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/terminal/index.html[22m [2m(+6ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/cli/index.html[22m [2m(+6ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/shai-hulud/index.html[22m [2m(+6ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/npm/index.html[22m [2m(+7ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/javascript/index.html[22m [2m(+7ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/cybersecurity/index.html[22m [2m(+6ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/productivity/index.html[22m [2m(+5ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/tool/index.html[22m [2m(+6ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/ubuntu/index.html[22m [2m(+6ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/linux/index.html[22m [2m(+9ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/curl/index.html[22m [2m(+5ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/ip-lookup/index.html[22m [2m(+5ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/qr-code/index.html[22m [2m(+5ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/weather-report/index.html[22m [2m(+6ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/cryptocurrency/index.html[22m [2m(+5ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/tech-tips/index.html[22m [2m(+5ms)[22m 
+[2m18:17:19[22m   [34mΓö£ΓöÇ[39m [2m/tags/command-line/index.html[22m [2m(+5ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/windows/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/wsl/index.html[22m [2m(+9ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/flux1/index.html[22m [2m(+5ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/text-to-image/index.html[22m [2m(+5ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/genai/index.html[22m [2m(+5ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/nodejs/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/pnpm/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/supply-chain/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/devops/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/raspberry-pi/index.html[22m [2m(+5ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/google-colab/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/samurai/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/motion-tracking/index.html[22m [2m(+8ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/machine-learning/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/zellij/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/tts/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/voice-synthesis/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/kokoro/index.html[22m [2m(+5ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/huggingface/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/asdf/index.html[22m [2m(+5ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/mise/index.html[22m [2m(+8ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/toolchain/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/version-manager/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/git/index.html[22m [2m(+5ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/installation-guide/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/gpu-acceleration/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/githubactions/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/discord/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/clawdbot/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/node-js/index.html[22m [2m(+5ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/tui/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/mac/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/diffusers/index.html[22m [2m(+5ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/kali-linux/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/mesop/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/supply-chain-security/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/monorepo/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/github-actions/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/wsl2/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/cursor/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/development/index.html[22m [2m(+5ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/tutorial/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/vscode/index.html[22m [2m(+8ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/extension/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/shell/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/mcp/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/snyk/index.html[22m [2m(+5ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/google-code-assist/index.html[22m [2m(+10ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/tags/index.html[22m [2m(+11ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/index.html[22m [2m(+15ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/6-easy-ways-to-run-llm-locally/index.html[22m [2m(+9ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/a-quick-look-at-the-claw-family/index.html[22m [2m(+11ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/build-ai-agents-phidata-ollama/index.html[22m [2m(+9ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/build-text-extractor-python-under-30-lines/index.html[22m [2m(+8ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/building-terax-from-source-on-an-intel-mac/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/check-shai-hulud-compromise/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/cli-tools-for-boosting-developer-productivity/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/completely-uninstall-ollama-ubuntu/index.html[22m [2m(+6ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/curl-ip-lookup-qr-code-weather-crypto/index.html[22m [2m(+8ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/docker-setup-wsl2-ubuntu-24-04/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/flux-1-age-accuracy-longer-prompts/index.html[22m [2m(+10ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/fortifying-nodejs-supply-chain-pnpm-security/index.html[22m [2m(+8ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/how-to-install-docker-raspberry-pi/index.html[22m [2m(+9ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/how-to-run-samurai-on-google-colab/index.html[22m [2m(+8ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/install-zellij-on-wsl/index.html[22m [2m(+16ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/kokoro-tts-google-colab-tutorial/index.html[22m [2m(+9ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/login-huggingface-google-colab/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/migration-from-asdf-to-mise/index.html[22m [2m(+9ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/oidc-authentication-succeeded-but-npm-publish-returned-404-here-s-what-happened/index.html[22m [2m(+8ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/ollama-llm-install-wsl/index.html[22m [2m(+8ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/prevent-huggingface-spaces-sleep-github-actions/index.html[22m [2m(+8ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/run-bitnet-wsl2-inference/index.html[22m [2m(+10ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/run-clawdbot-locally-discord/index.html[22m [2m(+8ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/run-flux1-on-mac-with-diffusers/index.html[22m [2m(+10ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/run-kali-linux-gui-apps-on-wsl2/index.html[22m [2m(+8ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/run-ollama-on-google-colab/index.html[22m [2m(+9ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/simple-chatbot-mesop-ollama-tutorial/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/strengthening-dependency-security-in-a-monorepo/index.html[22m [2m(+8ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/update-docker-on-wsl2/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/use-local-llm-with-cursor/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/vscode-export-import-extensions/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/vulnerability-scan-with-snyk-mcp-server-and-google-code-assist/index.html[22m [2m(+8ms)[22m 
+[2m18:17:20[22m   [34mΓö£ΓöÇ[39m [2m/wsl2-access-issue-error-0x80072745/index.html[22m [2m(+7ms)[22m 
+[2m18:17:20[22m [32mΓ£ô Completed in 2.58s.
+[39m
+[42m[30m generating optimized images [39m[49m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/github-mark.BwyJR_2w_t0lC4.svg [2m(reused cache entry)[22m [2m(+7ms)[22m [2m(1/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/linkedin-white.CjRZETt6_j3OI6.svg [2m(reused cache entry)[22m [2m(+8ms)[22m [2m(2/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/github-mark-white.S2fJVXLq_t0lC4.svg [2m(reused cache entry)[22m [2m(+8ms)[22m [2m(3/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/small-koji.BRWfAkNf_1H1Qsi.webp [2m(reused cache entry)[22m [2m(+8ms)[22m [2m(4/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/linkedin-black.BQi-522x_j3OI6.svg [2m(reused cache entry)[22m [2m(+9ms)[22m [2m(5/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/lm-studio.DN-jYVW1_1Ud9M2.webp [2m(reused cache entry)[22m [2m(+10ms)[22m [2m(6/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/404-not-found.B9gbr-fO_Z1Vr4OJ.webp [2m(reused cache entry)[22m [2m(+10ms)[22m [2m(7/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/gpt4all.sB5O4Ung_VKQLq.webp [2m(reused cache entry)[22m [2m(+10ms)[22m [2m(8/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/koji.DA0U5L8f_5cAOO.webp [2m(reused cache entry)[22m [2m(+12ms)[22m [2m(9/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/ollama.5Zz8So48_ZCHuBW.webp [2m(reused cache entry)[22m [2m(+12ms)[22m [2m(10/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/jan.BEGeCCqD_Z1ug4lW.webp [2m(reused cache entry)[22m [2m(+12ms)[22m [2m(11/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/nextchat.DbcXC9z5_ZW18AR.webp [2m(reused cache entry)[22m [2m(+12ms)[22m [2m(12/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/koji.C5sMnqKx_2o5u3.webp [2m(reused cache entry)[22m [2m(+14ms)[22m [2m(13/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/cover.B-DzEzvs_ZAJror.webp [2m(reused cache entry)[22m [2m(+14ms)[22m [2m(14/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/orc_cover.BvmCY5PW_ZcT3L7.webp [2m(reused cache entry)[22m [2m(+16ms)[22m [2m(15/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/cover.ClYRHQLg_Z1WLB30.webp [2m(reused cache entry)[22m [2m(+17ms)[22m [2m(16/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/cover.D2HfQPHk_Z22q4QE.webp [2m(reused cache entry)[22m [2m(+18ms)[22m [2m(17/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/cover.I2TifPdz_MSKBh.webp [2m(reused cache entry)[22m [2m(+18ms)[22m [2m(18/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/cover.Bs8rjilR_WiHNk.webp [2m(reused cache entry)[22m [2m(+18ms)[22m [2m(19/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/wsl.CNVawvIh_2nq9N2.webp [2m(reused cache entry)[22m [2m(+18ms)[22m [2m(20/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/70.BUvwGTE9_21EiGc.webp [2m(reused cache entry)[22m [2m(+14ms)[22m [2m(21/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/60.ZcP044xB_Z2hkjY4.webp [2m(reused cache entry)[22m [2m(+14ms)[22m [2m(22/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/40.CuUR_vrR_Z2kId5r.webp [2m(reused cache entry)[22m [2m(+14ms)[22m [2m(23/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/50.BGqwj4p-_Z2qlruy.webp [2m(reused cache entry)[22m [2m(+14ms)[22m [2m(24/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/20.DpIhWbOK_ZCeAYp.webp [2m(reused cache entry)[22m [2m(+15ms)[22m [2m(25/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/30.CjPvQQHc_ZqvSbi.webp [2m(reused cache entry)[22m [2m(+15ms)[22m [2m(26/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/gym_70.Bcj3lRG4_Z1DUnkM.webp [2m(reused cache entry)[22m [2m(+15ms)[22m [2m(27/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/70_female.CtSm83XL_ZoMo6F.webp [2m(reused cache entry)[22m [2m(+16ms)[22m [2m(28/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/60_female.Civ7zur-_Z1eh7gs.webp [2m(reused cache entry)[22m [2m(+17ms)[22m [2m(29/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/gym_30.DbZ4llAu_ZX0Ua5.webp [2m(reused cache entry)[22m [2m(+17ms)[22m [2m(30/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/50_female.BiIHRqKC_Z1Tj3Mu.webp [2m(reused cache entry)[22m [2m(+17ms)[22m [2m(31/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/40_female.DKS9Cm8m_28Xjfd.webp [2m(reused cache entry)[22m [2m(+20ms)[22m [2m(32/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/20_female.CMZsmCwL_2f5nXw.webp [2m(reused cache entry)[22m [2m(+13ms)[22m [2m(33/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/30_female.CrC5XIwh_RGDOs.webp [2m(reused cache entry)[22m [2m(+13ms)[22m [2m(34/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/10_female.DjADI-tj_1OFvr8.webp [2m(reused cache entry)[22m [2m(+15ms)[22m [2m(35/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/cover.uGF0Bjcx_Z1GUo9R.webp [2m(reused cache entry)[22m [2m(+17ms)[22m [2m(36/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/cover.D9fSC0pw_Zd0pWC.webp [2m(reused cache entry)[22m [2m(+12ms)[22m [2m(37/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/cover.X9gt7XvA_Z565es.webp [2m(reused cache entry)[22m [2m(+12ms)[22m [2m(38/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/raspberry-pi.DGleusz-_2ds5Uo.webp [2m(reused cache entry)[22m [2m(+13ms)[22m [2m(39/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/cover.B6B87-NA_1bI7Bv.webp [2m(reused cache entry)[22m [2m(+12ms)[22m [2m(40/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/cover.BdGvft3A_Z2j7KmF.webp [2m(reused cache entry)[22m [2m(+14ms)[22m [2m(41/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/Zellij.CQk-VOLp_Zxi045.webp [2m(reused cache entry)[22m [2m(+15ms)[22m [2m(42/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/output.yUwqdsmk_qS108.webp [2m(reused cache entry)[22m [2m(+13ms)[22m [2m(43/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/cover.DUFYfoA4_8s884.webp [2m(reused cache entry)[22m [2m(+15ms)[22m [2m(44/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/cover.CT8iXYDA_1HMKGU.webp [2m(reused cache entry)[22m [2m(+15ms)[22m [2m(45/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/cover.McH4x0QQ_Z1JmF7u.webp [2m(reused cache entry)[22m [2m(+14ms)[22m [2m(46/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/cover.CtV7jnbX_Z1lMINy.webp [2m(reused cache entry)[22m [2m(+13ms)[22m [2m(47/48)[22m
+[2m18:17:20[22m   [32mΓû╢[39m /_astro/cover.DFGmRVEM_213Lh6.webp [2m(reused cache entry)[22m [2m(+12ms)[22m [2m(48/48)[22m
+[2m18:17:20[22m [32mΓ£ô Completed in 55ms.
+[39m
+[2m18:17:20[22m [34m[build][39m [32mΓ£ô Completed in 4.30s.[39m
+[2m18:17:20[22m [34m[@astrojs/sitemap][39m `sitemap-index.xml` created at `dist`
+[2m18:17:20[22m [34m[build][39m 251 page(s) built in [1m5.96s[22m
+[2m18:17:20[22m [34m[build][39m [1mComplete![22m
