@@ -7,9 +7,9 @@ export async function GET(context) {
 	const allPosts = await getCollection('blog');
 	const enPosts = filterByLang(allPosts, 'en');
 	const jaPosts = filterByLang(allPosts, 'ja');
-	const jaMap = new Map(jaPosts.map(p => [getBaseSlug(p), p]));
+	const jaMap = new Map(jaPosts.map((p) => [getBaseSlug(p), p]));
 
-	const posts = enPosts.map(enPost => {
+	const posts = enPosts.map((enPost) => {
 		const baseSlug = getBaseSlug(enPost);
 		return jaMap.get(baseSlug) ?? enPost;
 	});
@@ -17,7 +17,7 @@ export async function GET(context) {
 	// Add ja-only posts
 	for (const jaPost of jaPosts) {
 		const baseSlug = getBaseSlug(jaPost);
-		if (!enPosts.some(e => getBaseSlug(e) === baseSlug)) {
+		if (!enPosts.some((e) => getBaseSlug(e) === baseSlug)) {
 			posts.push(jaPost);
 		}
 	}

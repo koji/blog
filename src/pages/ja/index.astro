@@ -1,11 +1,9 @@
 ---
 import { getCollection } from 'astro:content';
-import type { CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostsByYear from '../../components/PostsByYear.astro';
 import { filterByLang, useTranslations, getBaseSlug } from '@src/i18n/utils';
 
-type BlogPost = CollectionEntry<'blog'>;
 const lang = 'ja' as const;
 const t = useTranslations(lang);
 const title = t('page.index.title')
