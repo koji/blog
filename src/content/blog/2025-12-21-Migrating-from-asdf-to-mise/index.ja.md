@@ -96,12 +96,12 @@ mise install
 
 ## 4. asdf → mise コマンド対応表
 
-| asdf (modern)              | mise equivalent                    | 備考                                   |
-| -------------------------- | ---------------------------------- | --------------------------------------- |
-| `.tool-versions`           | `mise.toml`                        | プロジェクト定義          |
-| `asdf set <tool> <ver>`    | Edit `mise.toml`                   | `asdf set` replaces `asdf local/global` |
-| `asdf install`             | `mise install`                     | 全ツールをインストール               |
-| `asdf current`             | `mise current`                     | アクティブなバージョンを表示                    |
-| `asdf plugin list`         | `mise ls`                          | インストール済みツール一覧                    |
+| asdf (modern)           | mise equivalent  | 備考                                    |
+| ----------------------- | ---------------- | --------------------------------------- |
+| `.tool-versions`        | `mise.toml`      | プロジェクト定義                        |
+| `asdf set <tool> <ver>` | Edit `mise.toml` | `asdf set` replaces `asdf local/global` |
+| `asdf install`          | `mise install`   | 全ツールをインストール                  |
+| `asdf current`          | `mise current`   | アクティブなバージョンを表示            |
+| `asdf plugin list`      | `mise ls`        | インストール済みツール一覧              |
 
 日本語版のサンプル記事です。英語版と同じ `slug` で `index.ja.md` として配置することで、`/ja/migration-from-asdf-to-mise/` で表示されます。
