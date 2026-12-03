@@ -1,0 +1,21 @@
+.body {
+	background-color: #f5f5f7;
+	color: #1d1d1f;
+	padding-top: 4rem;
+}
+
+@media (width >= 40rem) {
+	.body {
+		padding-top: 0;
+	}
+}
+
+:global(.dark) .body {
+	background-color: #000;
+	color: #fff;
+}
+
+.main {
+	padding-block: 2rem;
+	min-height: calc(100vh - 160px);
+}

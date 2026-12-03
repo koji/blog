@@ -1,0 +1,43 @@
+.footer {
+	background-color: #f5f5f7;
+	border-top: 1px solid rgb(0 0 0 / 10%);
+	margin-top: 2rem;
+}
+
+:global(.dark) .footer {
+	background-color: #242426;
+	border-top-color: rgb(255 255 255 / 10%);
+}
+
+.inner {
+	padding-block: 1.5rem;
+}
+
+.row {
+	font-size: 0.75rem;
+	color: rgb(0 0 0 / 48%);
+	letter-spacing: -0.12px;
+}
+
+@media (width >= 48rem) {
+	.row {
+		display: flex;
+		justify-content: space-between;
+	}
+}
+
+:global(.dark) .row {
+	color: rgb(255 255 255 / 48%);
+}
+
+.author-link {
+	color: #06c;
+}
+
+.author-link:hover {
+	text-decoration: underline;
+}
+
+:global(.dark) .author-link {
+	color: #2997ff;
+}

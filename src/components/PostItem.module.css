@@ -1,0 +1,72 @@
+.root {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	border-bottom: 1px solid rgb(0 0 0 / 10%);
+	padding-block: 0.75rem;
+	margin-bottom: 0.25rem;
+	text-transform: capitalize;
+	transition:
+		color 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+		background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+		border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+		text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+		fill 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+		stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (width >= 40rem) {
+	.root {
+		flex-direction: row;
+		align-items: center;
+	}
+}
+
+:global(.dark) .root {
+	border-bottom-color: rgb(255 255 255 / 10%);
+}
+
+.date {
+	color: rgb(0 0 0 / 48%);
+	font-size: 0.875rem;
+	line-height: calc(1.25 / 0.875);
+	width: 6rem;
+	flex-shrink: 0;
+	letter-spacing: -0.224px;
+}
+
+:global(.dark) .date {
+	color: rgb(255 255 255 / 48%);
+}
+
+.title {
+	font-weight: 600;
+	flex-grow: 1;
+	color: #1d1d1f;
+	letter-spacing: -0.374px;
+	transition:
+		color 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+		background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+		border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+		text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+		fill 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+		stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+:global(.dark) .title {
+	color: #fff;
+}
+
+.root:hover .title {
+	color: #06c;
+}
+
+:global(.dark) .root:hover .title {
+	color: #2997ff;
+}
+
+.tags {
+	display: flex;
+	gap: 0.5rem;
+	flex-shrink: 0;
+}

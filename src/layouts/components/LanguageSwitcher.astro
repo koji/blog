@@ -1,5 +1,6 @@
 ---
 import { languages, getLocalizedPath, type Lang } from '@src/i18n/utils';
+import styles from './LanguageSwitcher.module.css';
 
 interface Props {
 	lang: Lang;
@@ -13,9 +14,9 @@ const switchHref = getLocalizedPath(currentPath, otherLang);
 
 <a
 	href={switchHref}
-	class='px-2.5 py-1.5 text-xs font-medium rounded-full border border-black/10 dark:border-white/10 hover:bg-black/5 dark:hover:bg-white/10 transition-colors'
+	class={styles.link}
 	aria-label={`Switch to ${languages[otherLang]}`}
 >
-	<span class='hidden sm:inline'>{languages[otherLang]}</span>
-	<span class='sm:hidden'>{otherLang.toUpperCase()}</span>
+	<span class={styles.full}>{languages[otherLang]}</span>
+	<span class={styles.short}>{otherLang.toUpperCase()}</span>
 </a>

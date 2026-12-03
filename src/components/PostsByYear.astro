@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import PostItem from './PostItem.astro';
+import styles from './PostsByYear.module.css';
 
 type BlogPost = CollectionEntry<'blog'>;
 const { posts, lang } = Astro.props;
@@ -31,8 +32,8 @@ const groupedPosts = groupPostsByYear(posts);
 
 {
 	groupedPosts.map(({ year, posts }) => (
-		<div class='mb-10'>
-			<h2 class='text-[28px] font-semibold mb-4 text-apple-near-black dark:text-white tracking-[0.196px] leading-[1.14]'>{year}</h2>
+		<div class={styles.group}>
+			<h2 class={styles.year}>{year}</h2>
 			<div>
 				{posts.map((post: BlogPost, i: number) => (
 					<PostItem post={post} lang={lang} key={`post-${i}`} />

@@ -1,0 +1,135 @@
+.grid {
+	display: grid;
+	grid-template-columns: repeat(12, minmax(0, 1fr));
+	gap: 1.25rem;
+}
+
+.project {
+	composes: card from '../styles/shared.module.css';
+	grid-column: span 12 / span 12;
+	padding: 1.25rem;
+	box-shadow: rgb(0 0 0 / 22%) 3px 5px 30px 0;
+}
+
+@media (width >= 40rem) {
+	.project {
+		grid-column: span 6 / span 6;
+	}
+}
+
+@media (width >= 64rem) {
+	.project {
+		grid-column: span 4 / span 4;
+	}
+}
+
+.head {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.tags {
+	display: flex;
+	gap: 0.5rem;
+}
+
+.tag-small {
+	composes: tag from '../styles/shared.module.css';
+	font-size: 0.75rem;
+	line-height: calc(1 / 0.75);
+}
+
+.stars {
+	flex-shrink: 0;
+}
+
+.stars-link {
+	composes: tag from '../styles/shared.module.css';
+	font-size: 0.75rem;
+	line-height: calc(1 / 0.75);
+	display: flex;
+	align-items: center;
+	gap: 0.25rem;
+}
+
+.light-only {
+	display: block;
+}
+
+.dark-only {
+	display: none;
+}
+
+:global(.dark) .light-only {
+	display: none;
+}
+
+:global(.dark) .dark-only {
+	display: block;
+}
+
+.name {
+	font-weight: 600;
+	margin-block: 0.75rem;
+	color: #1d1d1f;
+	letter-spacing: 0.196px;
+	line-height: 1.14;
+}
+
+:global(.dark) .name {
+	color: #fff;
+}
+
+.link {
+	color: #06c;
+}
+
+.link:hover {
+	text-decoration: underline;
+}
+
+:global(.dark) .link {
+	color: #2997ff;
+}
+
+.description {
+	display: -webkit-box;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+	color: rgb(0 0 0 / 80%);
+	margin-bottom: 1rem;
+	min-height: 50px;
+	font-size: 15px;
+	line-height: 1.47;
+	letter-spacing: -0.374px;
+}
+
+:global(.dark) .description {
+	color: rgb(255 255 255 / 80%);
+}
+
+.actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: 0.75rem;
+}
+
+.action-link {
+	color: #06c;
+	font-size: 0.875rem;
+	line-height: calc(1.25 / 0.875);
+	letter-spacing: -0.224px;
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.action-link:hover {
+	text-decoration: underline;
+}
+
+:global(.dark) .action-link {
+	color: #2997ff;
+}
