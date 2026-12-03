@@ -7,10 +7,7 @@
 
 .image {
 	display: block; /* mx-autoを効かせるために必要 */
-	margin-top: 2rem; /* my-8 (32px) */
-	margin-bottom: 2rem; /* my-8 (32px) */
-	margin-left: auto; /* mx-auto */
-	margin-right: auto; /* mx-auto */
+	margin: 2rem auto; /* my-8 (32px) */ /* my-8 (32px) */ /* mx-auto */ /* mx-auto */
 }
 
 .content {
@@ -29,15 +26,15 @@
 
 .description {
 	font-size: 17px;
-	color: rgba(0, 0, 0, 0.8); /* text-black/80 */
+	color: rgb(0 0 0 / 80%); /* text-black/80 */
 	line-height: 1.47;
 	letter-spacing: -0.374px;
 }
 
 :global(.dark) .title {
-	color: #ffffff;
+	color: #fff;
 }
 
 :global(.dark) .description {
-	color: rgba(255, 255, 255, 0.8);
+	color: rgb(255 255 255 / 80%);
 }

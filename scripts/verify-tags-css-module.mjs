@@ -73,10 +73,10 @@ for (const locale of locales) {
 	const baselineCss = readFileSync(locale.baselineCssPath, 'utf8');
 
 	for (const pattern of [
-		/\.text-\\\[40px\\\]\{font-size:40px\}/,
-		/\.mb-10\{margin-bottom:calc\(var\(--spacing\) \* 10\)\}/,
-		/\.border-black\\\/10\{border-color:#0000001a\}/,
-		/\.dark\\:text-white:where\(\.dark,\.dark \*\)\{color:var\(--color-white\)\}/
+		/\.text-\\\[40px\\\]\s*\{\s*font-size:\s*40px/,
+		/\.mb-10\s*\{\s*margin-bottom:\s*calc\(\s*var\(\s*--spacing\s*\)\s*\*\s*10\s*\)/,
+		/\.border-black\\\/10\s*\{\s*border-color:\s*#0000001a/,
+		/\.dark\\:text-white:where\(\s*\.dark\s*,\s*\.dark\s+\*\s*\)\s*\{\s*color:\s*var\(\s*--color-white\s*\)/
 	]) {
 		assert.match(
 			baselineCss,
@@ -155,8 +155,11 @@ for (const locale of locales) {
 			'description',
 			'group',
 			'letter',
-			'tagList'
-		].map((local) => [local, findClass(local)])
+			'tag-list'
+		].map((local) => [
+			local === 'tag-list' ? 'tagList' : local,
+			findClass(local)
+		])
 	);
 	const baseChecks = [
 		[

@@ -1,0 +1,8 @@
+$ oxfmt --check
+Checking formatting...
+
+package.json (0ms)
+
+Format issues found in above 1 files. Run without `--check` to fix.
+Finished in 5401ms on 101 files using 16 threads.
+error: script "fmt:check" exited with code 1
