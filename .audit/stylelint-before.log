@@ -1,0 +1,17 @@
+command: bunx stylelint "src/**/*.module.css"
+
+src/pages/404.module.css
+  34:1  Γ£û  Unknown pseudo-class selector ":global"  selector-pseudo-class-no-unknown
+  38:1  Γ£û  Unknown pseudo-class selector ":global"  selector-pseudo-class-no-unknown
+
+src/pages/tags/index.module.css
+  58:1  Γ£û  Expected class selector ".tagList" to be kebab-case  selector-class-pattern
+  66:2  Γ£û  Unknown property "composes"                          property-no-unknown
+  69:1  Γ£û  Unknown pseudo-class selector ":global"              selector-pseudo-class-no-unknown
+  73:1  Γ£û  Unknown pseudo-class selector ":global"              selector-pseudo-class-no-unknown
+  77:1  Γ£û  Unknown pseudo-class selector ":global"              selector-pseudo-class-no-unknown
+  81:1  Γ£û  Unknown pseudo-class selector ":global"              selector-pseudo-class-no-unknown
+
+Γ£û 8 problems (8 errors, 0 warnings)
+
+

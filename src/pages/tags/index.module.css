@@ -55,7 +55,7 @@
 	line-height: 1.14;
 }
 
-.tagList {
+.tag-list {
 	display: flex;
 	flex-wrap: wrap;
 	align-items: center;

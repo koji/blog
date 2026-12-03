@@ -67,7 +67,7 @@ const description = t('page.tags.description');
       {groupedTags.map(({ letter, tags }) => (
         <div class={styles.group}>
           <h2 class={styles.letter}>{letter}</h2>
-          <div class={styles.tagList}>
+          <div class={styles['tag-list']}>
             {
               (tags || [] )?.map((tag: Tag) => (
                 <a
