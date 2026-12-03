@@ -14,7 +14,7 @@
 		"fmt:check": "oxfmt --check",
 		"knip": "knip",
 		"lint:css": "stylelint \"src/**/*.module.css\"",
-    "lint:css:fix": "stylelint \"src/**/*.module.css\" --fix"
+		"lint:css:fix": "stylelint \"src/**/*.module.css\" --fix"
 	},
 	"dependencies": {
 		"@astrojs/check": "0.9.12",

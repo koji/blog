@@ -34,3 +34,6 @@ ts	phase	decision	why	evidence	result
 2026-12-03T05:15:02Z	review	added command headers and a real after-log	file creation with Tee-Object produced no file for clean output, so the repro pair was incomplete	.audit/stylelint-before.log:1, .audit/stylelint-after.log:1-2	evidence complete
 2026-12-03T05:15:02Z	review	added the npm registry URL as peer-range evidence	the local package.json does not show the peer range of the package that was rejected	https://registry.npmjs.org/stylelint-config-css-modules/latest	peer range verified
 2026-12-03T05:15:02Z	review	qualified the build result as 0 errors with one pre-existing router warning	the build log contains a warning for /projects/projects that predates this fix	.audit/build.log:159	claim corrected
+2026-12-03T05:26:17Z	bugfix	reproduced the full fmt:check failure and stored the output	the reported surface is the package script, not a single-file guess	.audit/fmt-check-before.log	package.json only
+2026-12-03T05:26:17Z	bugfix	ran oxfmt on package.json	the only deviation was four spaces on the lint:css:fix line while the file uses tabs	git diff package.json	one line reindented
+2026-12-03T05:26:17Z	done	verified fmt:check after the fix	the original command now reports all files formatted	.audit/fmt-check-after.log	VERIFIED
