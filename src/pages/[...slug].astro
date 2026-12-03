@@ -15,6 +15,7 @@ import {
   useTranslations,
   getLocalizedPath,
 } from "@src/i18n/utils";
+import styles from "./post.module.css";
 
 const { GISCUS_REPO, GISCUS_REPO_ID, GISCUS_CATEGORY, GISCUS_CATEGORY_ID } =
   loadEnv(process.env.NODE_ENV || "production", process.cwd(), "");
@@ -51,25 +52,25 @@ const t = useTranslations(lang);
   image={coverImage?.src || undefined}
   lang={lang}
 >
-  <div class="container lg:flex gap-10">
-    <main class="overflow-hidden grow">
+  <div class={styles.layout}>
+    <main class={styles.main}>
       <article>
         <Prose>
           <div>
             <h1
-              class="!my-1 leading-[1.07] text-apple-near-black dark:text-white tracking-[-0.28px]"
+              class={styles.title}
             >
               {title}
             </h1>
             <div
-              class="text-sm mt-2 sm:mt-0 py-1 md:text-right flex flex-col sm:flex-row gap-3 sm:justify-between sm:items-center tracking-[-0.224px]"
+              class={styles.meta}
             >
               {
                 (
-                  <div class="flex gap-2">
+                  <div class={styles.tags}>
                     {(tags || [])?.map((tag: string) => (
                       <a
-                        class="tag-apple"
+                        class={styles.tag}
                         href={getLocalizedPath(`/tags/${slugify(tag)}/`, lang)}
                       >
                         {tag}
@@ -78,19 +79,19 @@ const t = useTranslations(lang);
                   </div>
                 )
               }
-              <div class="text-black/48 dark:text-white/48">
+              <div class={styles.date}>
                 {
                   updatedDate ? (
                     <>
                       {t("post.updatedOn")}{" "}
-                      <strong class="text-apple-near-black dark:text-white font-semibold">
+                      <strong class={styles["date-strong"]}>
                         <FormattedDate date={updatedDate} lang={lang} />
                       </strong>
                     </>
                   ) : (
                     <>
                       {t("post.publishedOn")}{" "}
-                      <strong class="text-apple-near-black dark:text-white font-semibold">
+                      <strong class={styles["date-strong"]}>
                         <FormattedDate date={pubDate} lang={lang} />
                       </strong>
                     </>
@@ -99,11 +100,11 @@ const t = useTranslations(lang);
               </div>
             </div>
           </div>
-          <div class="py-3 overflow-hidden">
+          <div class={styles["cover-wrap"]}>
             {
               coverImage && (
                 <Image
-                  class="rounded-apple-lg w-full m-0 lg:mb-2"
+                  class={styles.cover}
                   src={coverImage}
                   alt={title}
                   loading="eager"
@@ -137,8 +138,8 @@ const t = useTranslations(lang);
         }
       </article>
     </main>
-    <div class="shrink-0 w-[280px] hidden md:block">
-      <div class="mb-4">
+    <div class={styles.sidebar}>
+      <div class={styles["sidebar-inner"]}>
         <AboutTheAuthor lang={lang} />
       </div>
       <TableOfContent headings={headings} lang={lang} />
@@ -152,12 +153,8 @@ const t = useTranslations(lang);
   );
   const links = Array.from(document.querySelectorAll("nav.toc ul li a"));
 
-  const inactiveClasses = ["border-transparent", "text-inherit"];
-  const activeClasses = [
-    "border-blue-500",
-    "text-blue-600",
-    "dark:text-blue-400",
-  ];
+  const inactiveClasses = ["toc-link-inactive"];
+  const activeClasses = ["toc-link-active"];
 
   const idToLink = new Map(
     links

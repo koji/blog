@@ -63,7 +63,7 @@
 }
 
 .tag {
-	composes: tag-apple from global;
+	composes: tag from '../../styles/shared.module.css';
 }
 
 :global(.dark) .title {
