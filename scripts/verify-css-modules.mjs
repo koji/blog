@@ -68,10 +68,15 @@ const pages = {
 	notFound: 'dist/404.html'
 };
 const pageCss = (html) => {
+	const linked = [
+		...html.matchAll(/<link rel="stylesheet" href="\/_astro\/([^"]+\.css)">/g)
+	]
+		.map((m) => read(join('dist/_astro', m[1])))
+		.join('\n');
 	const inline = [...html.matchAll(/<style>([\s\S]*?)<\/style>/g)]
 		.map((m) => m[1])
 		.join('\n');
-	return `${distCss}\n${inline}`;
+	return `${linked}\n${inline}`;
 };
 
 const expectRule = (css, classHint, declarations, label) => {
