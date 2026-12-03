@@ -62,7 +62,7 @@ const expectDeclarations = (body, declarations, label) => {
 
 assert.match(
 	moduleSource,
-	/\.tag\s*\{\s*composes: tag-apple from global;\s*\}/,
+	/\.tag\s*\{\s*composes: tag from '..\/..\/styles\/shared.module.css';\s*\}/,
 	'tag composition missing from module source'
 );
 
@@ -112,13 +112,30 @@ for (const locale of locales) {
 		`${locale.name} global stylesheet link missing from built page`
 	);
 	const globalCss = readFileSync(`dist/_astro/${linkedStylesheet}`, 'utf8');
+	// Phase 2 split the CSS across every linked stylesheet and the
+	// inline style blocks, so the module checks read all of them.
+	const allCss =
+		globalCss +
+		[...html.matchAll(/<link rel="stylesheet" href="\/_astro\/([^"]+\.css)">/g)]
+			.map((m) => readFileSync(`dist/_astro/${m[1]}`, 'utf8'))
+			.join('\n') +
+		[...html.matchAll(/<style>([\s\S]*?)<\/style>/g)]
+			.map((m) => m[1])
+			.join('\n');
+	const sharedTagClass = html.match(
+		/class="([A-Za-z0-9_-]*tag[A-Za-z0-9_-]*) ([A-Za-z0-9_-]*tag[A-Za-z0-9_-]*)"/
+	)?.[2];
+	assert.ok(
+		sharedTagClass,
+		`${locale.name} composed shared tag class missing from built page`
+	);
 	assert.match(
 		globalCss,
-		/\.tag-apple\{/,
-		`${locale.name} global tag styles missing from built CSS`
+		new RegExp(`\\.${sharedTagClass}\\{[^}]*border-radius:980px`),
+		`${locale.name} shared tag styles missing from built CSS`
 	);
 
-	const style = html.match(/<style>([\s\S]*?)<\/style>/)?.[1];
+	const style = allCss;
 	assert.ok(style, `${locale.name} module CSS missing from built page`);
 	const stylesheetIndex = html.indexOf('rel="stylesheet"');
 	const styleIndex = html.indexOf('<style>');
@@ -131,9 +148,19 @@ for (const locale of locales) {
 		`${locale.name} module CSS must follow the global stylesheet`
 	);
 
+	// Phase 2 inlines the shared module CSS in the same style block,
+	// ahead of this page module. The page module classes share one hash
+	// segment, and tag-list exists only in this module, so anchor on it.
+	const moduleHash = style.match(
+		/\.([A-Za-z0-9_-]*tag-list_([A-Za-z0-9]+)_[0-9]+)\{/
+	)?.[2];
+	assert.ok(
+		moduleHash,
+		`${locale.name} tag-list class missing from module CSS`
+	);
 	const findClass = (local) => {
 		const match = style.match(
-			new RegExp(`\\.([A-Za-z0-9_-]*${local}[A-Za-z0-9_-]*)\\{`)
+			new RegExp(`\\.([A-Za-z0-9_-]*${local}_${moduleHash}_[0-9]+)\\{`)
 		);
 		assert.ok(match, `${locale.name} ${local} class missing from module CSS`);
 		return match[1];
@@ -141,10 +168,13 @@ for (const locale of locales) {
 	const bodyOf = (selector, source = style) =>
 		source.match(new RegExp(`${escape(selector)}\\{([^}]*)\\}`))?.[1] ?? '';
 	const mediaBlock = (condition) => {
-		const match = style.match(
-			new RegExp(`@media \\(${condition}\\)\\{([\\s\\S]*?)\\}\\}`)
+		const blocks = style.matchAll(
+			new RegExp(`@media \\(${condition}\\)\\{([\\s\\S]*?)\\}\\}`, 'g')
 		);
-		return match ? `${match[1]}}` : '';
+		for (const match of blocks) {
+			if (match[1].includes(`.${classes.container}`)) return `${match[1]}}`;
+		}
+		return '';
 	};
 
 	const classes = Object.fromEntries(
@@ -267,14 +297,16 @@ for (const locale of locales) {
 			`${locale.name} ${local} missing from rendered markup`
 		);
 	}
-	const tagAttribute = slot.match(/class="([^"]*\btag-apple\b[^"]*)"/);
+	const tagAttribute = slot.match(
+		new RegExp(`class="([^"]*_${moduleHash}_[0-9]+ [^"]*)"`)
+	);
 	assert.ok(
 		tagAttribute,
 		`${locale.name} tag composition missing from rendered markup`
 	);
 	const tagClass = tagAttribute[1]
 		.split(/\s+/)
-		.find((value) => value !== 'tag-apple');
+		.find((value) => !value.includes(`_${moduleHash}_`));
 	assert.ok(
 		tagClass,
 		`${locale.name} tag module class missing from rendered markup`
