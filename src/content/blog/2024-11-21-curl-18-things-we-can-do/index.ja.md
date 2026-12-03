@@ -5,7 +5,16 @@ slug: 'curl-ip-lookup-qr-code-weather-crypto.ja'
 description: 'cURLの潜在能力を最大限に引き出そう！IPアドレスの確認、QRコードの生成、天気予報の表示、仮想通貨レートの追跡まで、シンプルなコマンドで実現する方法をステップバイステップで解説します。開発者やテック愛好家にぴったりの一本です！'
 pubDate: '2024-11-21'
 updatedDate: '2024-11-21'
-tags: ['cURL', 'IP Lookup', 'QR Code', 'Weather Report', 'Cryptocurrency', 'Tech Tips', 'Command Line']
+tags:
+  [
+    'cURL',
+    'IP Lookup',
+    'QR Code',
+    'Weather Report',
+    'Cryptocurrency',
+    'Tech Tips',
+    'Command Line'
+  ]
 coverImage: './cover.jpg'
 ---
 

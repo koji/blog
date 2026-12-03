@@ -5,7 +5,8 @@ slug: 'how-to-run-samurai-on-google-colab.ja'
 description: 'SAM（Segment Anything Model）をベースにしたゼロショットのビジュアルトラッキングモデル「SAMURAI」をGoogle Colabで実行する方法を解説します。GPUランタイムの設定、依存関係のインストール、LaSOTデータセットを使った推論の実行までをステップバイステップで紹介します。'
 pubDate: '2024-11-25'
 updatedDate: '2024-11-25'
-tags: ['google-colab', 'samurai', 'motion-tracking', 'python', 'machine-learning']
+tags:
+  ['google-colab', 'samurai', 'motion-tracking', 'python', 'machine-learning']
 coverImage: './cover.png'
 ---
 

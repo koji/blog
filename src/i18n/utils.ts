@@ -77,10 +77,14 @@ type UiKey = keyof (typeof ui)[typeof defaultLang];
  * t('page.tag.title', { tag: 'React' }) // => 'タグ「React」の投稿一覧'
  */
 export function useTranslations(lang: Lang) {
-	return function t(key: UiKey, replacements?: Record<string, string | number>): string {
+	return function t(
+		key: UiKey,
+		replacements?: Record<string, string | number>
+	): string {
 		const langDict = ui[lang] as Record<string, string> | undefined;
 		const defaultDict = ui[defaultLang] as Record<string, string>;
-		let text: string = (langDict && langDict[key]) ?? defaultDict[key] ?? String(key);
+		let text: string =
+			(langDict && langDict[key]) ?? defaultDict[key] ?? String(key);
 
 		if (replacements) {
 			for (const [k, v] of Object.entries(replacements)) {
@@ -135,7 +139,8 @@ export function getBaseId(id: string): string {
  * Handles `slug` ending with `.ja` and/or `/index`.
  */
 export function getBaseSlug(entry: any): string {
-	let slug: string = (entry as any).slug ?? (entry as any).data?.slug ?? entry.id ?? '';
+	let slug: string =
+		(entry as any).slug ?? (entry as any).data?.slug ?? entry.id ?? '';
 
 	// Strip trailing .ja suffix if present
 	if (slug.endsWith('.ja')) {
@@ -188,7 +193,10 @@ export function getUrlFromEntry(entry: any, lang: Lang): string {
 /**
  * Filter an array of content collection entries by language.
  */
-export function filterByLang<T extends { id: string }>(entries: T[], lang: Lang): T[] {
+export function filterByLang<T extends { id: string }>(
+	entries: T[],
+	lang: Lang
+): T[] {
 	return entries.filter((entry) => getLangFromEntry(entry as any) === lang);
 }
 
@@ -197,7 +205,10 @@ export function filterByLang<T extends { id: string }>(entries: T[], lang: Lang)
  * where possible, otherwise falling back to default language.
  * Useful for language switcher logic.
  */
-export function getEntriesByLang<T extends { id: string }>(entries: T[], lang: Lang): Map<string, T> {
+export function getEntriesByLang<T extends { id: string }>(
+	entries: T[],
+	lang: Lang
+): Map<string, T> {
 	const map = new Map<string, T>();
 	for (const entry of entries) {
 		const baseId = getBaseId(entry.id);

@@ -5,7 +5,16 @@ slug: 'curl-ip-lookup-qr-code-weather-crypto'
 description: 'Unlock the full potential of cURL! This step-by-step guide covers everything from checking your IP, generating QR codes, viewing weather reports, and tracking cryptocurrency rates with simple commands. Perfect for developers and tech enthusiasts alike!'
 pubDate: '2024-11-21'
 updatedDate: '2024-11-21'
-tags: ['cURL', 'IP Lookup', 'QR Code', 'Weather Report', 'Cryptocurrency', 'Tech Tips', 'Command Line']
+tags:
+  [
+    'cURL',
+    'IP Lookup',
+    'QR Code',
+    'Weather Report',
+    'Cryptocurrency',
+    'Tech Tips',
+    'Command Line'
+  ]
 coverImage: './cover.jpg'
 ---
 

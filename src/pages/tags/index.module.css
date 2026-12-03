@@ -1,0 +1,83 @@
+.container {
+	width: 100%;
+	margin-inline: auto;
+	padding-inline: 1rem;
+}
+
+@media (min-width: 40rem) {
+	.container {
+		max-width: none;
+	}
+}
+
+@media (min-width: 980px) {
+	.container {
+		max-width: 980px;
+	}
+}
+
+.intro {
+	margin-bottom: 2.5rem;
+}
+
+.title {
+	margin-bottom: 0.5rem;
+	color: #1d1d1f;
+	font-size: 40px;
+	font-weight: 600;
+	letter-spacing: -0.28px;
+	line-height: 1.1;
+}
+
+.description {
+	color: #000c;
+	font-size: 17px;
+	letter-spacing: -0.374px;
+	line-height: 1.47;
+}
+
+.group {
+	display: flex;
+	gap: 0.75rem;
+	margin-bottom: 1.25rem;
+	padding-block: 1rem;
+	border-bottom: 1px solid #0000001a;
+	text-transform: capitalize;
+}
+
+.letter {
+	width: 2rem;
+	flex-shrink: 0;
+	color: #1d1d1f;
+	font-size: 28px;
+	font-weight: 600;
+	letter-spacing: 0.196px;
+	line-height: 1.14;
+}
+
+.tagList {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.tag {
+	composes: tag-apple from global;
+}
+
+:global(.dark) .title {
+	color: #fff;
+}
+
+:global(.dark) .description {
+	color: #fffc;
+}
+
+:global(.dark) .group {
+	border-bottom-color: #ffffff1a;
+}
+
+:global(.dark) .letter {
+	color: #fff;
+}

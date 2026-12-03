@@ -30,7 +30,8 @@ export const autoNewTabExternalLinks: RehypePlugin = (options?: Options) => {
 	};
 };
 
-const isAnchor = (element: any) => element.tagName == 'a' && element.properties && 'href' in element.properties;
+const isAnchor = (element: any) =>
+	element.tagName == 'a' && element.properties && 'href' in element.properties;
 
 const getUrl = (element: any) => {
 	if (!element.properties) {

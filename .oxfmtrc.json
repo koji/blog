@@ -1,6 +1,6 @@
 {
 	"$schema": "./node_modules/oxfmt/configuration_schema.json",
-	"printWidth": 140,
+	"printWidth": 80,
 	"tabWidth": 2,
 	"useTabs": true,
 	"semi": true,
@@ -12,5 +12,6 @@
 	"bracketSameLine": true,
 	"arrowParens": "always",
 	"proseWrap": "preserve",
-	"htmlWhitespaceSensitivity": "css"
+	"htmlWhitespaceSensitivity": "css",
+	"ignorePatterns": ["./.audit"]
 }
