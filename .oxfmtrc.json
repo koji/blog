@@ -13,5 +13,5 @@
 	"arrowParens": "always",
 	"proseWrap": "preserve",
 	"htmlWhitespaceSensitivity": "css",
-	"ignorePatterns": ["./.audit"]
+	"ignorePatterns": ["./.audit/**"]
 }

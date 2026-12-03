@@ -4,13 +4,13 @@
 	padding-inline: 1rem;
 }
 
-@media (min-width: 40rem) {
+@media (width >= 40rem) {
 	.container {
 		max-width: none;
 	}
 }
 
-@media (min-width: 980px) {
+@media (width >= 980px) {
 	.container {
 		max-width: 980px;
 	}
