@@ -1,0 +1,47 @@
+.layout {
+	width: 100%;
+	gap: 4rem;
+	margin-bottom: 2.5rem;
+}
+
+@media (width >= 48rem) {
+	.layout {
+		display: flex;
+		align-items: center;
+	}
+}
+
+.intro {
+	text-wrap: pretty;
+	line-height: 1.47;
+}
+
+.heading {
+	font-size: 40px;
+	font-weight: 600;
+	margin-bottom: 1rem;
+	color: #1d1d1f;
+	line-height: 1.07;
+	letter-spacing: -0.28px;
+}
+
+:global(.dark) .heading {
+	color: #fff;
+}
+
+.lead {
+	font-size: 17px;
+}
+
+.photo {
+	border-radius: 12px;
+	transform: rotate(3deg);
+	margin-inline: 1rem;
+	box-shadow: rgb(0 0 0 / 22%) 3px 5px 30px 0;
+}
+
+@media (width >= 48rem) {
+	.photo {
+		margin-inline: 0;
+	}
+}

@@ -1,148 +1,300 @@
-@import 'tailwindcss';
-@config "../../tailwind.config.mjs";
-@custom-variant dark (&:where(.dark, .dark *));
-
-@layer base {
-	html {
-		font-family:
-			'SF Pro Text', 'SF Pro Icons', 'Helvetica Neue', Helvetica, Arial,
-			sans-serif;
-		-webkit-font-smoothing: antialiased;
-		-moz-osx-font-smoothing: grayscale;
-	}
-
-	body {
-		@apply bg-apple-light-gray text-apple-near-black;
-		letter-spacing: -0.374px;
-		font-size: 17px;
-		line-height: 1.47;
-	}
-
-	.dark body,
-	.dark {
-		@apply bg-black text-white;
-	}
-
-	pre,
-	code {
-		font-size: 0.875rem;
-	}
-
-	h1,
-	h2,
-	h3,
-	h4,
-	h5,
-	h6 {
-		font-family:
-			'SF Pro Display', 'SF Pro Icons', 'Helvetica Neue', Helvetica, Arial,
-			sans-serif;
-		font-weight: 600;
-	}
-	h1 {
-		line-height: 1.07;
-		letter-spacing: -0.28px;
-	}
-	h2 {
-		line-height: 1.1;
-	}
-	h3 {
-		line-height: 1.14;
-		letter-spacing: 0.196px;
-	}
-
-	a {
-		transition:
-			color 0.2s ease,
-			text-decoration 0.2s ease;
-	}
-
-	::selection {
-		background-color: rgba(0, 113, 227, 0.2);
-	}
+:root {
+	--color-black: #000;
+	--color-white: #fff;
+	--font-weight-semibold: 600;
+	--spacing: 0.25rem;
 }
 
-@layer components {
-	/* Apple Blue CTA button */
-	.btn-apple {
-		@apply text-white font-normal;
-		background: #0071e3;
-		padding: 8px 15px;
-		border-radius: 8px;
-		border: 1px solid transparent;
-		font-size: 17px;
-		font-family:
-			'SF Pro Text', 'SF Pro Icons', 'Helvetica Neue', Helvetica, Arial,
-			sans-serif;
-		transition: all 0.2s ease;
-	}
-	.btn-apple:hover {
-		background: #0077ed;
-	}
-	.btn-apple:focus-visible {
-		outline: 2px solid #0071e3;
-		outline-offset: 2px;
-	}
+/* Preflight. Ported from the Tailwind CSS v4 preflight in the
+   pre-migration build so element defaults stay the same. */
+*,
+::after,
+::before,
+::backdrop {
+	box-sizing: border-box;
+	border: 0 solid;
+	margin: 0;
+	padding: 0;
+}
 
-	/* Apple pill link */
-	.btn-apple-pill {
-		@apply no-underline font-normal;
-		font-size: 14px;
-		color: #0066cc;
-		border: 1px solid #0066cc;
-		border-radius: 980px;
-		padding: 4px 14px;
-		transition: all 0.2s ease;
-	}
-	.btn-apple-pill:hover {
-		background: #0066cc;
-		color: #ffffff;
-	}
-	.dark .btn-apple-pill {
-		color: #2997ff;
-		border-color: #2997ff;
-	}
-	.dark .btn-apple-pill:hover {
-		background: #2997ff;
-		color: #000000;
-	}
+::file-selector-button {
+	box-sizing: border-box;
+	border: 0 solid;
+	margin: 0;
+	padding: 0;
+	font: inherit;
+	font-feature-settings: inherit;
+	font-variation-settings: inherit;
+	letter-spacing: inherit;
+	color: inherit;
+	opacity: 1;
+	background-color: transparent;
+	border-radius: 0;
+	appearance: button;
+	margin-inline-end: 4px;
+}
 
-	/* Apple card */
-	.card-apple {
-		background: #ffffff;
-		border-radius: 8px;
-		transition: box-shadow 0.3s ease;
-	}
-	.card-apple:hover {
-		box-shadow: rgba(0, 0, 0, 0.22) 3px 5px 30px 0px;
-	}
-	.dark .card-apple {
-		background: #272729;
-	}
+html,
+:host {
+	-webkit-text-size-adjust: 100%;
+	tab-size: 4;
+	line-height: 1.5;
+	font-family:
+		ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+		'Segoe UI Symbol', 'Noto Color Emoji';
+	font-feature-settings: normal;
+	font-variation-settings: normal;
+	-webkit-tap-highlight-color: transparent;
+}
 
-	/* Apple tag pill */
-	.tag-apple {
-		@apply text-sm no-underline px-3 py-1;
-		font-weight: 400;
-		border-radius: 980px;
-		color: #0066cc;
-		background: transparent;
-		border: 1px solid #d2d2d7;
-		letter-spacing: -0.224px;
-		transition: all 0.2s ease;
-	}
-	.tag-apple:hover {
-		background: #0071e3;
-		color: #ffffff;
-		border-color: #0071e3;
-	}
-	.dark .tag-apple {
-		color: #2997ff;
-		border-color: #424245;
-	}
-	.dark .tag-apple:hover {
-		background: #2997ff;
-		color: #000000;
-		border-color: #2997ff;
-	}
+hr {
+	height: 0;
+	color: inherit;
+	border-top-width: 1px;
+}
+
+abbr:where([title]) {
+	text-decoration: underline dotted;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-size: inherit;
+	font-weight: inherit;
+}
+
+a {
+	color: inherit;
+	text-decoration: inherit;
+}
+
+b,
+strong {
+	font-weight: bolder;
+}
+
+code,
+kbd,
+samp,
+pre {
+	font-family:
+		ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono',
+		'Courier New', monospace;
+	font-feature-settings: normal;
+	font-variation-settings: normal;
+	font-size: 1em;
+}
+
+small {
+	font-size: 80%;
+}
+
+sub,
+sup {
+	vertical-align: baseline;
+	font-size: 75%;
+	line-height: 0;
+	position: relative;
+}
+
+sub {
+	bottom: -0.25em;
+}
+
+sup {
+	top: -0.5em;
+}
+
+table {
+	text-indent: 0;
+	border-color: inherit;
+	border-collapse: collapse;
+}
+
+:-moz-focusring {
+	outline: auto;
+}
+
+progress {
+	vertical-align: baseline;
+}
+
+summary {
+	display: list-item;
+}
+
+ol,
+ul,
+menu {
+	list-style: none;
+}
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+	vertical-align: middle;
+	display: block;
+}
+
+img,
+video {
+	max-width: 100%;
+	height: auto;
+}
+
+button,
+input,
+select,
+optgroup,
+textarea {
+	font: inherit;
+	font-feature-settings: inherit;
+	font-variation-settings: inherit;
+	letter-spacing: inherit;
+	color: inherit;
+	opacity: 1;
+	background-color: transparent;
+	border-radius: 0;
+}
+
+:where(select:is([multiple], [size])) optgroup {
+	font-weight: bolder;
+}
+
+:where(select:is([multiple], [size])) optgroup option {
+	padding-inline-start: 20px;
+}
+
+::placeholder {
+	opacity: 1;
+	color: color-mix(in oklab, currentcolor 50%, transparent);
+}
+
+textarea {
+	resize: vertical;
+}
+
+::-webkit-search-decoration {
+	-webkit-appearance: none;
+}
+
+::-webkit-date-and-time-value {
+	min-height: 1lh;
+	text-align: inherit;
+}
+
+::-webkit-datetime-edit {
+	display: inline-flex;
+}
+
+::-webkit-datetime-edit-fields-wrapper {
+	padding: 0;
+}
+
+::-webkit-datetime-edit,
+::-webkit-datetime-edit-year-field,
+::-webkit-datetime-edit-month-field,
+::-webkit-datetime-edit-day-field,
+::-webkit-datetime-edit-hour-field,
+::-webkit-datetime-edit-minute-field,
+::-webkit-datetime-edit-second-field,
+::-webkit-datetime-edit-millisecond-field,
+::-webkit-datetime-edit-meridiem-field {
+	padding-block: 0;
+}
+
+::-webkit-calendar-picker-indicator {
+	line-height: 1;
+}
+
+:-moz-ui-invalid {
+	box-shadow: none;
+}
+
+button,
+input:where([type='button'], [type='reset'], [type='submit']) {
+	appearance: button;
+}
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+	height: auto;
+}
+
+[hidden]:where(:not([hidden='until-found'])) {
+	display: none !important;
+}
+
+/* Site base styles. These were the @layer base rules in the old
+   global.css, with the @apply utilities written out. */
+html {
+	font-family:
+		'SF Pro Text', 'SF Pro Icons', 'Helvetica Neue', Helvetica, Arial,
+		sans-serif;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+body {
+	background-color: #f5f5f7;
+	color: #1d1d1f;
+	letter-spacing: -0.374px;
+	font-size: 17px;
+	line-height: 1.47;
+}
+
+.dark body,
+.dark {
+	background-color: #000;
+	color: #fff;
+}
+
+pre,
+code {
+	font-size: 0.875rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family:
+		'SF Pro Display', 'SF Pro Icons', 'Helvetica Neue', Helvetica, Arial,
+		sans-serif;
+	font-weight: 600;
+}
+
+h1 {
+	line-height: 1.07;
+	letter-spacing: -0.28px;
+}
+
+h2 {
+	line-height: 1.1;
+}
+
+h3 {
+	line-height: 1.14;
+	letter-spacing: 0.196px;
+}
+
+a {
+	transition:
+		color 0.2s ease,
+		text-decoration 0.2s ease;
+}
+
+::selection {
+	background-color: rgb(0 113 227 / 20%);
 }

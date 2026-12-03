@@ -4,52 +4,53 @@ import type { Project } from '../pages/projects/projects';
 import { kFormatter } from '../utils';
 import GithubWhite from '@src/assets/img/github-mark-white.svg';
 import GithubBlack from '@src/assets/img/github-mark.svg';
+import styles from './ProjectList.module.css';
 
 const { projects } = Astro.props;
 ---
 
-<div class='grid grid-cols-12 gap-5'>
+<div class={styles.grid}>
 	{
 		projects.map((project: Project) => (
-			<div class='col-span-12 sm:col-span-6 lg:col-span-4 card-apple p-5 shadow-apple'>
-				<div class='flex justify-between items-center'>
-					<div class='flex gap-2'>
+			<div class={styles.project}>
+				<div class={styles.head}>
+					<div class={styles.tags}>
 						{(project.tags || [])?.map((tag: string) => (
-							<span class='tag-apple text-xs'>
+							<span class={styles['tag-small']}>
 								{tag}
 							</span>
 						))}
 					</div>
 
 					{project.stargazers_count !== undefined && (
-						<div class='shrink-0'>
+						<div class={styles.stars}>
 								<a
 									href={project.html_url}
 									target='_blank'
 									rel='noopener noreferrer'
-									class='tag-apple text-xs flex items-center gap-1'>
-								<Image src={GithubBlack} height={12} class='dark:hidden' alt='Github stars' />
-								<Image src={GithubWhite} height={12} class='hidden dark:block' alt='Github stars' />
+									class={styles['stars-link']}>
+								<Image src={GithubBlack} height={12} class={styles['light-only']} alt='Github stars' />
+								<Image src={GithubWhite} height={12} class={styles['dark-only']} alt='Github stars' />
 								{kFormatter(project.stargazers_count)} stars
 							</a>
 						</div>
 					)}
 				</div>
-				<h3 class='font-semibold my-3 text-apple-near-black dark:text-white tracking-[0.196px] leading-[1.14]'>
-					<a class='text-apple-link-blue dark:text-apple-bright-blue hover:underline' href={project.demoLink} target='_blank' rel={project.demoLinkRel}>
+				<h3 class={styles.name}>
+					<a class={styles.link} href={project.demoLink} target='_blank' rel={project.demoLinkRel}>
 						{project.name}
 					</a>
 				</h3>
-				<div class='line-clamp-2 text-black/80 dark:text-white/80 mb-4 min-h-[50px] text-[15px] leading-[1.47] tracking-[-0.374px]'>
+				<div class={styles.description}>
 					<p>{project.description}</p>
 				</div>
-				<div class='flex justify-end gap-3'>
+				<div class={styles.actions}>
 					{project.postLink && (
-						<a class='text-apple-link-blue dark:text-apple-bright-blue hover:underline text-sm tracking-[-0.224px] flex items-center gap-2' href={project.postLink}>
+						<a class={styles['action-link']} href={project.postLink}>
 							Article
 						</a>
 					)}
-					<a class='text-apple-link-blue dark:text-apple-bright-blue hover:underline text-sm tracking-[-0.224px] flex items-center gap-2' href={project.demoLink} target='_blank' rel={project.demoLinkRel}>
+					<a class={styles['action-link']} href={project.demoLink} target='_blank' rel={project.demoLinkRel}>
 						Demo
 						<svg
 							xmlns='http://www.w3.org/2000/svg'

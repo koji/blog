@@ -8,6 +8,8 @@ import GithubBlack from '@src/assets/img/github-mark.svg';
 import LinkedInBlack from '@src/assets/img/linkedin-black.svg';
 import LinkedInWhite from '@src/assets/img/linkedin-white.svg';
 import { useTranslations, getLocalizedPath, type Lang } from '@src/i18n/utils';
+import shared from '@src/styles/shared.module.css';
+import styles from './Header.module.css';
 
 interface Props {
 	lang?: Lang;
@@ -31,38 +33,38 @@ const LINKEDIN_URL = 'https://www.linkedin.com/in/kojikanao';
 const GITHUB_LINK = 'https://github.com/koji/blog';
 ---
 
-<header id='site-header' class='w-full z-[999] transition duration-300'>
-	<div class='container'>
-		<nav class='flex gap-4 items-center justify-between py-3'>
-			<h2 class='m-0'>
-				<a href={homeHref} class='flex gap-4 items-center'>
-					<Image src={KojiLogo} alt='Your site name' class='rounded-full w-11 shadow-apple' />
+<header id='site-header' class={styles.header}>
+	<div class={shared.container}>
+		<nav class={styles.nav}>
+			<h2 class={styles['logo-heading']}>
+				<a href={homeHref} class={styles['logo-link']}>
+					<Image src={KojiLogo} alt='Your site name' class={styles.logo} />
 				</a>
 			</h2>
-			<div class='flex items-center gap-1'>
-				<a class='p-3 dark:hidden' href={LINKEDIN_URL} target='_blank' rel='noopener noreferrer'>
-					<div class='h-8 w-8 rounded-apple'>
+			<div class={styles.actions}>
+				<a class:list={[styles['icon-link'], styles['light-only']]} href={LINKEDIN_URL} target='_blank' rel='noopener noreferrer'>
+					<div class={styles['icon-box']}>
 						<Image src={LinkedInWhite} width={32} height={32} alt='LinkedIn logo' />
 					</div>
 				</a>
-				<a class='p-3 hidden dark:block' href={LINKEDIN_URL} target='_blank' rel='noopener noreferrer'>
-					<div class='h-8 w-8 rounded-apple'>
+				<a class:list={[styles['icon-link'], styles['dark-only']]} href={LINKEDIN_URL} target='_blank' rel='noopener noreferrer'>
+					<div class={styles['icon-box']}>
 						<Image src={LinkedInBlack} width={32} height={32} alt='LinkedIn logo' />
 					</div>
 				</a>
 
-				<a class='p-3 dark:hidden' href={GITHUB_LINK} target='_blank' rel='noopener noreferrer'>
+				<a class:list={[styles['icon-link'], styles['light-only']]} href={GITHUB_LINK} target='_blank' rel='noopener noreferrer'>
 					<Image src={GithubBlack} width={24} height={24} alt='GitHub logo Black' />
 				</a>
-				<a class='p-3 hidden dark:block' href={GITHUB_LINK} target='_blank' rel='noopener noreferrer'>
+				<a class:list={[styles['icon-link'], styles['dark-only']]} href={GITHUB_LINK} target='_blank' rel='noopener noreferrer'>
 					<Image src={GithubWhite} width={24} height={24} alt='GitHub logo White' />
 				</a>
 
-				<div class='ml-1'>
+				<div class={styles.switcher}>
 					<LanguageSwitcher lang={lang} />
 				</div>
 
-				<button class='p-3' id='themeToggle' aria-label={t('nav.aria.themeToggle')}>
+				<button class={styles.toggle} id='themeToggle' aria-label={t('nav.aria.themeToggle')}>
 					<svg
 						class='sun'
 						xmlns='http://www.w3.org/2000/svg'
@@ -95,10 +97,10 @@ const GITHUB_LINK = 'https://github.com/koji/blog';
 				</button>
 			</div>
 		</nav>
-		<div class='fixed top-3 w-auto max-w-full px-3 left-1/2 -translate-x-1/2 z-[999]'>
-			<div class='flex px-3 bg-white/80 dark:bg-black/80 backdrop-blur-xl backdrop-saturate-[180%] leading-tight rounded-apple-pill border border-black/10 dark:border-white/10'>
-				<div class='px-2.5 text-sm'>
-					<HeaderLink class='py-3 flex items-center' href={homeHref} aria-label={t('nav.home.aria')}>
+		<div class={styles.floating}>
+			<div class={styles['floating-bar']}>
+				<div class={styles['floating-item']}>
+					<HeaderLink class={styles['nav-link']} href={homeHref} aria-label={t('nav.home.aria')}>
 						<svg
 							xmlns='http://www.w3.org/2000/svg'
 							width='18'
@@ -118,8 +120,8 @@ const GITHUB_LINK = 'https://github.com/koji/blog';
 				</div>
 				{
 					menu.map((item) => (
-						<div class='px-2.5 text-xs'>
-							<HeaderLink class='py-3 flex items-center' href={item.link}>
+						<div class={styles['floating-item-small']}>
+							<HeaderLink class={styles['nav-link']} href={item.link}>
 								{item.label}
 							</HeaderLink>
 						</div>

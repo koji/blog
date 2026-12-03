@@ -1,0 +1,95 @@
+/* Shared primitives that more than one component or page uses.
+   Values match the Tailwind container config and the .tag-apple and
+   .card-apple classes from the old global.css. */
+
+.container {
+	width: 100%;
+	margin-inline: auto;
+	padding-inline: 1rem;
+}
+
+@media (width >= 40rem) {
+	.container {
+		max-width: none;
+	}
+}
+
+@media (width >= 980px) {
+	.container {
+		max-width: 980px;
+	}
+}
+
+.intro {
+	margin-bottom: 2.5rem;
+}
+
+.title {
+	margin-bottom: 0.5rem;
+	color: #1d1d1f;
+	font-size: 40px;
+	font-weight: 600;
+	letter-spacing: -0.28px;
+	line-height: 1.1;
+}
+
+.description {
+	color: rgb(0 0 0 / 80%);
+	font-size: 17px;
+	letter-spacing: -0.374px;
+	line-height: 1.47;
+}
+
+:global(.dark) .title {
+	color: #fff;
+}
+
+:global(.dark) .description {
+	color: rgb(255 255 255 / 80%);
+}
+
+.tag {
+	padding-inline: 0.75rem;
+	padding-block: 0.25rem;
+	font-size: 0.875rem;
+	line-height: calc(1.25 / 0.875);
+	font-weight: 400;
+	color: #06c;
+	letter-spacing: -0.224px;
+	background: transparent;
+	border: 1px solid #d2d2d7;
+	border-radius: 980px;
+	text-decoration: none;
+	transition: all 0.2s ease;
+}
+
+.tag:hover {
+	background: #0071e3;
+	color: #fff;
+	border-color: #0071e3;
+}
+
+:global(.dark) .tag {
+	color: #2997ff;
+	border-color: #424245;
+}
+
+:global(.dark) .tag:hover {
+	background: #2997ff;
+	color: #000;
+	border-color: #2997ff;
+}
+
+.card {
+	background: #fff;
+	border-radius: 8px;
+	transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+	box-shadow: rgb(0 0 0 / 22%) 3px 5px 30px 0;
+}
+
+:global(.dark) .card {
+	background: #272729;
+}

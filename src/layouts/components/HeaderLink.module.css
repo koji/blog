@@ -1,0 +1,35 @@
+.link {
+	transition:
+		color 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+		background-color 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+		border-color 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+		text-decoration-color 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+		fill 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+		stroke 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+	letter-spacing: -0.224px;
+}
+
+.active {
+	color: #1d1d1f;
+	font-weight: 600;
+}
+
+.inactive {
+	color: rgb(0 0 0 / 48%);
+}
+
+.inactive:hover {
+	color: #1d1d1f;
+}
+
+:global(.dark) .active {
+	color: #fff;
+}
+
+:global(.dark) .inactive {
+	color: rgb(255 255 255 / 48%);
+}
+
+:global(.dark) .inactive:hover {
+	color: #fff;
+}

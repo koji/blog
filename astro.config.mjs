@@ -5,8 +5,6 @@ import partytown from '@astrojs/partytown';
 import { autoNewTabExternalLinks } from './src/autoNewTabExternalLinks';
 import { optimizeMediaElements } from './src/optimizeMediaElements';
 
-import tailwindcss from '@tailwindcss/vite';
-
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://baxin.pages.dev/',
@@ -48,9 +46,5 @@ export default defineConfig({
 			],
 			optimizeMediaElements
 		]
-	},
-
-	vite: {
-		plugins: [tailwindcss()]
 	}
 });

@@ -4,6 +4,7 @@ import Header from './components/Header.astro';
 import Footer from './components/Footer.astro';
 import { loadEnv } from 'vite';
 import { getLangFromUrl } from '@src/i18n/utils';
+import styles from './BaseLayout.module.css';
 
 const { GTAG_MEASUREMENT_ID } = loadEnv(process.env.NODE_ENV || 'production', process.cwd(), '');
 const { title, description, image, lang } = Astro.props;
@@ -19,11 +20,9 @@ const currentLang = lang ?? getLangFromUrl(Astro.url);
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="manifest" href="/manifest.webmanifest">
 	</head>
-	<body
-		class="bg-apple-light-gray dark:bg-black dark:text-white text-apple-near-black pt-16 sm:pt-0"
-	>
+	<body class={styles.body}>
 		<Header lang={currentLang} />
-		<div class='py-8 min-h-[calc(100vh-160px)]'>
+		<div class={styles.main}>
 			<slot />
 		</div>
 		<Footer lang={currentLang} />

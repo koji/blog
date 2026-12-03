@@ -4,6 +4,8 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import kojiImg from "@src/assets/img/koji.jpg";
 import Prose from "../components/Prose.astro";
 import { useTranslations } from "@src/i18n/utils";
+import shared from "@src/styles/shared.module.css";
+import styles from "./about.module.css";
 
 const lang = "en" as const;
 const t = useTranslations(lang);
@@ -14,18 +16,16 @@ const t = useTranslations(lang);
   description={t("page.about.description")}
   lang={lang}
 >
-  <div class="container">
+  <div class={shared.container}>
     <main>
       <article>
-        <div class="w-full md:flex md:items-center gap-16 mb-10">
-          <div class="text-pretty leading-[1.47]">
-            <h1
-              class="text-[40px] font-semibold mb-4 text-apple-near-black dark:text-white leading-[1.07] tracking-[-0.28px]"
-            >
+        <div class={styles.layout}>
+          <div class={styles.intro}>
+            <h1 class={styles.heading}>
               {t("page.about.greeting")}
             </h1>
             <Prose>
-              <div class="text-[17px]">
+              <div class={styles.lead}>
                 <p>
                   I am a software engineer from Japan. I love sharing what i
                   know. I'm also active on <a
@@ -49,7 +49,7 @@ const t = useTranslations(lang);
             src={kojiImg}
             alt="koji"
             width={300}
-            class="rounded-apple-lg rotate-3 mx-4 md:mx-0 shadow-apple"
+            class={styles.photo}
           />
         </div>
         <Prose>

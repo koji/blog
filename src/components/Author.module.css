@@ -1,0 +1,62 @@
+.root {
+	display: flex;
+	gap: 1rem;
+	align-items: center;
+	line-height: 1.25;
+}
+
+.avatar {
+	border-radius: 9999px;
+	overflow: hidden;
+	flex-shrink: 0;
+	box-shadow: rgb(0 0 0 / 22%) 3px 5px 30px 0;
+}
+
+.sm {
+	width: 3rem;
+	height: 3rem;
+}
+
+.md {
+	width: 70px;
+	height: 70px;
+}
+
+.lg {
+	width: 90px;
+	height: 90px;
+}
+
+.name {
+	display: block;
+	font-weight: 600;
+	color: #1d1d1f;
+	transition:
+		color 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+		background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+		border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+		text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+		fill 0.15s cubic-bezier(0.4, 0, 0.2, 1),
+		stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.name:hover {
+	color: #06c;
+}
+
+:global(.dark) .name {
+	color: #fff;
+}
+
+:global(.dark) .name:hover {
+	color: #2997ff;
+}
+
+.role {
+	color: rgb(0 0 0 / 48%);
+	letter-spacing: -0.224px;
+}
+
+:global(.dark) .role {
+	color: rgb(255 255 255 / 48%);
+}

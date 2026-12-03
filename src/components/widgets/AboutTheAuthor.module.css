@@ -1,0 +1,38 @@
+.root {
+	padding-block: 1rem;
+	border-bottom: 1px solid rgb(0 0 0 / 10%);
+}
+
+:global(.dark) .root {
+	border-bottom-color: rgb(255 255 255 / 10%);
+}
+
+.heading {
+	font-weight: 600;
+	text-transform: uppercase;
+	margin-bottom: 1rem;
+	font-size: 0.75rem;
+	line-height: calc(1 / 0.75);
+	color: rgb(0 0 0 / 48%);
+	letter-spacing: -0.12px;
+}
+
+:global(.dark) .heading {
+	color: rgb(255 255 255 / 48%);
+}
+
+.body {
+	font-size: 14px;
+	margin-block: 1rem;
+	color: rgb(0 0 0 / 80%);
+	line-height: 1.43;
+	letter-spacing: -0.224px;
+}
+
+:global(.dark) .body {
+	color: rgb(255 255 255 / 80%);
+}
+
+.paragraph {
+	margin-bottom: 0.75rem;
+}

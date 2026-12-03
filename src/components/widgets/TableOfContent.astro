@@ -1,5 +1,6 @@
 ---
 import { useTranslations, type Lang } from '@src/i18n/utils';
+import styles from './TableOfContent.module.css';
 
 const { headings, maxLevel = 3, lang = 'en' } = Astro.props;
 const t = useTranslations(lang as Lang);
@@ -22,14 +23,14 @@ function buildToc(headings: any) {
 }
 ---
 
-<nav class='toc sticky top-4 py-2 lg:-ml-3'>
-	<h3 class='font-semibold uppercase mb-1 px-3 text-xs text-black/48 dark:text-white/48 tracking-[-0.12px]'>{t('widget.toc.title')}</h3>
-	<ul class='toc-list max-h-[calc(100vh-70px)] overflow-auto text-[14px] tracking-[-0.224px]'>
+<nav class:list={[styles.nav, 'toc']}>
+	<h3 class={styles.heading}>{t('widget.toc.title')}</h3>
+	<ul class={styles.list}>
 		{
 			toc.map((heading: any) => (
 				<li>
 					<a
-						class='block font-semibold py-1.5 px-3 border-l-2 border-transparent text-black/80 dark:text-white/80 leading-tight hover:text-apple-link-blue dark:hover:text-apple-bright-blue transition-colors'
+						class={styles.link}
 						href={'#' + heading.slug}>
 						{heading.text}
 					</a>
@@ -38,7 +39,7 @@ function buildToc(headings: any) {
 							{heading.subheadings.map((subheading: any) => (
 								<li>
 									<a
-										class='block py-1.5 pl-6 pr-3 border-l-2 border-transparent text-black/48 dark:text-white/48 leading-tight hover:text-apple-link-blue dark:hover:text-apple-bright-blue transition-colors'
+										class={styles['sub-link']}
 										href={'#' + subheading.slug}>
 										{subheading.text}
 									</a>
@@ -51,19 +52,3 @@ function buildToc(headings: any) {
 		}
 	</ul>
 </nav>
-<style>
-	.toc-list::-webkit-scrollbar {
-		width: 5px;
-	}
-	.toc-list::-webkit-scrollbar-track {
-		background: transparent;
-	}
-	.toc-list::-webkit-scrollbar-thumb {
-		background: #d2d2d7;
-		border-radius: 5px;
-	}
-	:global(.dark) .toc-list::-webkit-scrollbar-thumb {
-		background: #424245;
-		border-radius: 5px;
-	}
-</style>

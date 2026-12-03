@@ -1,0 +1,16 @@
+.group {
+	margin-bottom: 2.5rem;
+}
+
+.year {
+	font-size: 28px;
+	font-weight: 600;
+	margin-bottom: 1rem;
+	color: #1d1d1f;
+	letter-spacing: 0.196px;
+	line-height: 1.14;
+}
+
+:global(.dark) .year {
+	color: #fff;
+}

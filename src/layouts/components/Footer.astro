@@ -1,5 +1,7 @@
 ---
 import { useTranslations } from '@src/i18n/utils';
+import shared from '@src/styles/shared.module.css';
+import styles from './Footer.module.css';
 
 interface Props {
 	lang?: string;
@@ -9,12 +11,12 @@ const t = useTranslations(lang as 'en' | 'ja');
 const today = new Date();
 ---
 
-<footer class='bg-apple-light-gray dark:bg-apple-dark-surface-5 border-t border-black/10 dark:border-white/10 mt-8'>
-	<div class='container'>
-		<div class='py-6'>
-			<div class='md:flex text-xs text-black/48 dark:text-white/48 justify-between tracking-[-0.12px]'>
+<footer class={styles.footer}>
+	<div class={shared.container}>
+		<div class={styles.inner}>
+			<div class={styles.row}>
 				<div>{t('footer.copyright', { year: today.getFullYear() })}</div>
-				<div>{t('footer.template', { author: '' })}<a href='https://devaradise.com' target='_blank' rel='nofollow noopener' class='text-apple-link-blue dark:text-apple-bright-blue hover:underline'>{t('footer.template.author')}</a></div>
+				<div>{t('footer.template', { author: '' })}<a href='https://devaradise.com' target='_blank' rel='nofollow noopener' class={styles['author-link']}>{t('footer.template.author')}</a></div>
 			</div>
 		</div>
 	</div>

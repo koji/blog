@@ -3,6 +3,8 @@ import { slugify } from '../utils';
 import FormattedDate from './FormattedDate.astro';
 import type { CollectionEntry } from 'astro:content';
 import { getLangFromId, getLocalizedPath, getBaseSlug } from '@src/i18n/utils';
+import shared from '@src/styles/shared.module.css';
+import styles from './PostItem.module.css';
 
 type BlogPost = CollectionEntry<'blog'>;
 const { post, lang: propLang }: Record<string, any> | { post: BlogPost; lang?: string } = Astro.props
@@ -10,20 +12,20 @@ const lang = propLang ?? getLangFromId(post.id);
 const baseSlug = getBaseSlug(post);
 const postUrl = getLocalizedPath(`/${baseSlug}/`, lang as 'en' | 'ja');
 ---
-<div class='flex flex-col sm:flex-row gap-2 sm:items-center border-b border-black/10 dark:border-white/10 py-3 mb-1 capitalize group transition-colors'>
-  <div class='text-black/48 dark:text-white/48 text-sm w-24 shrink-0 tracking-[-0.224px]'>
+<div class={styles.root}>
+  <div class={styles.date}>
     <FormattedDate date={post.data.pubDate} lang={lang} />
   </div>
-  <h3 class='font-semibold grow text-apple-near-black dark:text-white group-hover:text-apple-link-blue dark:group-hover:text-apple-bright-blue transition-colors tracking-[-0.374px]'>
+  <h3 class={styles.title}>
     <a href={postUrl}>
       {post.data.title}
     </a>
   </h3>
-  <div class='flex gap-2 shrink-0'>
+  <div class={styles.tags}>
     {
       (post.data.tags || [] )?.map((tag: string) => (
         <a
-          class='tag-apple'
+          class={shared.tag}
           href={getLocalizedPath(`/tags/${slugify(tag)}/`, lang as 'en' | 'ja')}>
           {tag}
         </a>
