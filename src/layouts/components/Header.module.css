@@ -97,11 +97,13 @@
 .floating-item {
 	padding-inline: 0.625rem;
 	font-size: 0.875rem;
+	line-height: calc(1.25 / 0.875);
 }
 
 .floating-item-small {
 	padding-inline: 0.625rem;
 	font-size: 0.75rem;
+	line-height: calc(1 / 0.75);
 }
 
 .nav-link {
