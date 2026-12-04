@@ -115,10 +115,10 @@
 }
 
 :global(.toc-link-active) {
-	border-left-color: #3b82f6;
-	color: #2563eb;
+	border-left-color: oklch(62.3% 0.214 259.815deg);
+	color: oklch(54.6% 0.245 262.881deg);
 }
 
 :global(.dark) :global(.toc-link-active) {
-	color: #60a5fa;
+	color: oklch(70.7% 0.165 254.624deg);
 }

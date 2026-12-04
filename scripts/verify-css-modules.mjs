@@ -178,7 +178,7 @@ for (const [name, path] of Object.entries(pages)) {
 	);
 	assert.match(
 		css,
-		/\.toc-link-active\{[^}]*color:#2563eb/,
+		/\.toc-link-active\{[^}]*color:oklch\(54\.6% \.245 262\.881\)/,
 		'toc active rule missing'
 	);
 }
