@@ -59,11 +59,11 @@ When parents declare ranges that exclude the fix, force a patched version from t
 
 ```json
 {
-  "pnpm": {
-    "overrides": {
-      "<packageName>@<x.y.z": ">=x.y.z"
-    }
-  }
+	"pnpm": {
+		"overrides": {
+			"<packageName>@<x.y.z": ">=x.y.z"
+		}
+	}
 }
 ```
 

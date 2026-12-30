@@ -59,11 +59,11 @@ pnpm update <packageName> -r --depth Infinity
 
 ```json
 {
-  "pnpm": {
-    "overrides": {
-      "<packageName>@<x.y.z": ">=x.y.z"
-    }
-  }
+	"pnpm": {
+		"overrides": {
+			"<packageName>@<x.y.z": ">=x.y.z"
+		}
+	}
 }
 ```
 
